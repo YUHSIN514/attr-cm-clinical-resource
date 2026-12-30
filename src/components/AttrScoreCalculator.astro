@@ -65,17 +65,18 @@
             <input id="score-ivsd" type="number" min="0" max="40" step="0.1" inputmode="decimal" placeholder="例如 16" />
           </label>
           <label>
-            <span>Relative wall thickness <small>RWT</small></span>
-            <input id="score-rwt" type="number" min="0" max="2" step="0.01" inputmode="decimal" placeholder="例如 0.60" />
+            <span>Relative wall thickness <small>Mayo RWT</small></span>
+            <input id="score-rwt" type="number" min="0" max="2" step="any" inputmode="decimal" placeholder="例如 0.60" />
+            <small>僅輸入依 Mayo 原研究定義計算的 RWT；勿直接套用一般 Echo 報告的 2 × PWT ÷ LVEDD。</small>
           </label>
           <details class="rwt-helper">
-            <summary>不知道 RWT？自動計算</summary>
+            <summary>依 Mayo 原文自動計算 RWT</summary>
             <label>
               <span>LVEDD <small>mm</small></span>
               <input id="score-lvedd" type="number" min="20" max="90" step="0.1" inputmode="decimal" placeholder="例如 45" />
             </label>
             <button type="button" class="secondary-button" data-calc-rwt>計算 RWT</button>
-            <p class="helper-note" data-rwt-note>公式：RWT = (IVSd + PWT) ÷ LVEDD</p>
+            <p class="helper-note" data-rwt-note>Mayo 公式：RWT = (IVSd + PWT) ÷ LVEDD</p>
           </details>
         </div>
       </div>
@@ -357,30 +358,55 @@
       renderKumamoto();
     }
 
+    let useDerivedRwt = false;
+    const rwtFormula = 'Mayo 公式：RWT = (IVSd + PWT) ÷ LVEDD';
+    const rwtMeasurements = ['score-ivsd', 'score-pwt', 'score-lvedd'];
+
+    function updateDerivedRwt() {
+      const [ivsd, pwt, lvedd] = rwtMeasurements.map(numberValue);
+      const rwtInput = byId('score-rwt');
+      const note = root.querySelector('[data-rwt-note]');
+      const valid = rwtMeasurements.every(id => {
+        const el = byId(id);
+        return el instanceof HTMLInputElement && el.checkValidity();
+      });
+      if (!valid || ivsd === null || pwt === null || lvedd === null || ivsd <= 0 || pwt <= 0 || lvedd <= 0) {
+        if (rwtInput instanceof HTMLInputElement) rwtInput.value = '';
+        if (note) note.textContent = '請輸入有效的 IVSd、PWT 與 LVEDD（mm）。';
+        return;
+      }
+      // The measurement fields use 0.1 mm increments. Use integer tenths to avoid floating-point
+      // addition artifacts around the strict >0.57 threshold; do not round the ratio before scoring.
+      const rwt = (Math.round(ivsd * 10) + Math.round(pwt * 10)) / Math.round(lvedd * 10);
+      if (rwtInput instanceof HTMLInputElement) rwtInput.value = String(rwt);
+      if (note) note.textContent = `Mayo RWT = (${ivsd} + ${pwt}) ÷ ${lvedd} ≈ ${rwt.toFixed(4)}；以未四捨五入數值計分。`;
+    }
+
+    function handleCalculatorInput(event) {
+      const id = event.target?.id;
+      if (id === 'score-rwt') {
+        useDerivedRwt = false;
+        const note = root.querySelector('[data-rwt-note]');
+        if (note) note.textContent = rwtFormula + '（目前手動輸入）';
+      } else if (useDerivedRwt && rwtMeasurements.includes(id)) {
+        updateDerivedRwt();
+      }
+      renderAll();
+    }
+
     root.querySelectorAll('input, select').forEach((el) => {
-      el.addEventListener('input', renderAll);
-      el.addEventListener('change', renderAll);
+      el.addEventListener('input', handleCalculatorInput);
+      el.addEventListener('change', handleCalculatorInput);
     });
 
     root.querySelector('[data-calc-rwt]')?.addEventListener('click', () => {
-      const ivsd = numberValue('score-ivsd');
-      const pwt = numberValue('score-pwt');
-      const lvedd = numberValue('score-lvedd');
-      const rwtInput = byId('score-rwt');
-      const note = root.querySelector('[data-rwt-note]');
-      if (ivsd === null || pwt === null || lvedd === null || lvedd <= 0) {
-        if (note) note.textContent = '請先輸入 IVSd、PWT 與 LVEDD。';
-        return;
-      }
-      const rwt = (ivsd + pwt) / lvedd;
-      if (rwtInput instanceof HTMLInputElement) {
-        rwtInput.value = rwt.toFixed(2);
-        rwtInput.dispatchEvent(new Event('input', { bubbles: true }));
-      }
-      if (note) note.textContent = `RWT = (${ivsd} + ${pwt}) ÷ ${lvedd} = ${rwt.toFixed(2)}`;
+      useDerivedRwt = true;
+      updateDerivedRwt();
+      renderAll();
     });
 
     root.querySelector('[data-reset]')?.addEventListener('click', () => {
+      useDerivedRwt = false;
       root.querySelectorAll('input').forEach((el) => {
         if (el instanceof HTMLInputElement) el.value = '';
       });
@@ -389,7 +415,7 @@
         el.value = el.id === 'score-troponin-unit' ? 'ngL' : '';
       });
       const note = root.querySelector('[data-rwt-note]');
-      if (note) note.textContent = '公式：RWT = (IVSd + PWT) ÷ LVEDD';
+      if (note) note.textContent = rwtFormula;
       renderAll();
     });
 

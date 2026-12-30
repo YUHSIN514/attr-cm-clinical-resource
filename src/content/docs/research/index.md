@@ -16,7 +16,7 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 - 441 名 ATTR-CM 病人，來自 13 國 48 個中心，以 2:1:2 隨機分配至 tafamidis 80 mg、20 mg 或安慰劑，追蹤 30 個月。
 - 主要分析為全因死亡與心血管相關住院頻率的階層式合併，兩個 tafamidis 劑量組併計後顯著優於安慰劑（p=0.0006）。
-- 全因死亡 29.5% 對 42.9%（HR 0.70，95% CI 0.51–0.96）；心血管相關住院年化率 0.48 對 0.70（RRR 0.68，95% CI 0.56–0.81）。
+- 全因死亡 29.5% 對 42.9%（HR 0.70，95% CI 0.51–0.96）；心血管相關住院年化率 0.48 對 0.70 次／年（相對風險比 0.68，95% CI 0.56–0.81；相當於心血管相關住院發生率相對降低約 32%）。
 - 次要指標：6 分鐘行走距離的下降幅度較小（與安慰劑差距 75.68 m，p<0.001），KCCQ-OS 生活品質的下降幅度亦較小；兩者在第 6 個月即出現差異，存活率的差異則約於 18 個月後才浮現。
 - 收案未納入 A97S，而 A97S 是台灣最常見的 TTR 變異；這正是後面幾篇本土研究的出發點。
 
@@ -137,10 +137,12 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 **重點：**
 
-- 台大醫院 20 位 A97S ATTR-CM 病人，使用 tafamidis meglumine 61 mg/day，於基線與 12 個月進行 speckle tracking 心臟超音波。
+- 台大醫院 20 位 A97S ATTR-CM 病人，接受 tafamidis 61 mg/day（依原文 Methods；實際劑型待確認），於基線與 12 個月進行 speckle tracking 心臟超音波。
 - 12 個月後 GLS 顯著改善，其中以心尖段與中段的 longitudinal strain 改善最明顯。
 - 心臟侵犯較嚴重者（LVEF 較低或左心室壁較厚）治療反應幅度較大。
 - 補的正是 ATTR-ACT 未納入 A97S 的缺口。
+
+> **原文劑型註記：** 摘要與 Results 記載 tafamidis meglumine 61 mg/day，但 Methods 記載 tafamidis 61 mg/day。依官方藥品標示，tafamidis 61 mg 為游離酸劑型，對應 tafamidis meglumine 80 mg；兩者不可按毫克數直接互換。原文用語有不一致，尚無法據此確認研究實際使用的劑型，故本站不自行改稱 meglumine 80 mg 或確認為 free acid。參考 [FDA 藥品標示](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/211996s002%2C212161s002lbl.pdf)。
 
 - <a href="https://pubmed.ncbi.nlm.nih.gov/38223905/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10785723/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a>

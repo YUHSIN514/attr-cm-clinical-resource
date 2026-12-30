@@ -24,6 +24,10 @@ import AttrScoreCalculator from '../../../components/AttrScoreCalculator.astro';
 - Posterior wall thickness ≥12 mm：+1
 - Relative wall thickness >0.57：+2
 
+**Mayo RWT（原始研究 Figure 1 註腳 b）**：RWT =（IVSd + PWT）÷ LVEDD，三項均採舒張末期、相同單位。此公式不同於 ASE/EACVI 心室幾何常用公式 2 × PWT ÷ LVEDD，後者不能直接代入 Mayo 的 >0.57 門檻。
+
+例如 IVSd 16 mm、PWT 12 mm、LVEDD 45 mm，Mayo RWT = 28 ÷ 45 ≈ 0.6222（+2 分）；一般幾何 RWT = 24 ÷ 45 ≈ 0.5333，不能替代 Mayo RWT。自動計算使用未四捨五入的 RWT 判定門檻。
+
 原始來源：
 - <a href="https://jamanetwork.com/journals/jamacardiology/fullarticle/2796095" target="_blank" rel="noopener noreferrer">JAMA Cardiology｜A Simple Score to Identify Increased Risk of ATTR-CM in HFpEF ↗</a>
 - <a href="https://pubmed.ncbi.nlm.nih.gov/36069809/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>

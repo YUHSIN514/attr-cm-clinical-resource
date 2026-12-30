@@ -20,6 +20,8 @@ description: ATTR-CM 臨床預測工具的研究背景、適用族群與計分�
 - **Posterior wall thickness ≥12 mm**｜+1 分
 - **Relative wall thickness >0.57**｜+2 分
 
+**Mayo RWT（原始研究 Figure 1 註腳 b）**：RWT =（IVSd + PWT）÷ LVEDD，三項均採舒張末期、相同單位。此公式不同於 ASE/EACVI 心室幾何常用公式 2 × PWT ÷ LVEDD，後者不能直接代入 Mayo 的 >0.57 門檻。
+
 **≥6 分**為原研究的 high-risk cutoff。原研究沒有另外定義正式的 Low / Intermediate risk 分層，因此本站不自行增加未發表的風險分類。
 
 - <a href="../calculator/">開啟 ATTR-CM 計分工具 →</a>

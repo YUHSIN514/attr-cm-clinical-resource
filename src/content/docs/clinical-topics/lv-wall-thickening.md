@@ -31,7 +31,14 @@ description: 從年齡、壁厚、影像與臨床線索，到 ATTR-CM、AL、Fab
 
 Fabry 可有不同程度的增厚；不能單靠厚度選擇或排除病因。以上數值來自不同文件及用途，不是互斥的診斷區間。[1, 2, 3, 7]
 
-**量測重點：** HCM 著重舒張末期最大節段壁厚；TSOC ATTR-CM red flags 採中隔或後壁厚度。相對壁厚（RWT）使用後壁與左心室內徑計算。壁厚與心室質量及幾何型態需一併評估。
+**量測重點：** HCM 著重舒張末期最大節段壁厚；TSOC ATTR-CM red flags 採中隔或後壁厚度。壁厚與心室質量及幾何型態需一併評估。
+
+**相對壁厚（RWT）須依用途區分公式：**
+
+- **一般 Echo 心室幾何（ASE/EACVI 2015）**：RWT = 2 × PWT ÷ LVEDD。[7]
+- **Mayo ATTR-CM Score（Davies et al., 2022，Figure 1 註腳 b）**：RWT =（IVSd + PWT）÷ LVEDD；原研究 RWT >0.57 得 2 分。[8]
+
+兩者不可混用。以 IVSd 16 mm、PWT 12 mm、LVEDD 45 mm 為例，Mayo RWT ≈ 0.6222（+2 分），一般幾何 RWT ≈ 0.5333；不能以後者代入 Mayo 門檻。
 
 **12 mm 是提高警覺的線索，不是排除線。** 早期或非典型疾病可不符合典型壁厚表現。
 
@@ -113,6 +120,7 @@ Fabry：可依性別與臨床情境安排 α-Gal A 活性、lyso-Gb3 與 GLA 基
 4. [TSOC/SNMROC 2025｜PYP 骨顯像更新共識](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701493/)
 5. [ASE 2026｜成人遺傳性心肌病變多模態心血管影像指引](https://www.asecho.org/guideline/multimodality-cardiovascular-imaging-of-adult-patients-with-genetic-cardiomyopathies/)
 6. [ESC 2026｜心衰竭指引（Table 20、Figure 23）](https://doi.org/10.1093/eurheartj/ehag100)
-7. [ASE/EACVI 2015｜成人心腔定量建議（Table 6）](https://pubmed.ncbi.nlm.nih.gov/25559473/)
+7. [ASE/EACVI 2015｜成人心腔定量建議（LV mass 與幾何型態）](https://www.asecho.org/wp-content/uploads/2016/02/2015_ChamberQuantificationREV.pdf)
+8. [Davies et al.｜Mayo ATTR-CM Score（JAMA Cardiology 2022；Figure 1 註腳 b）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9453635/)
 
 延伸閱讀：[本站｜指引與共識](/attr-cm-clinical-resource/guidelines/)。

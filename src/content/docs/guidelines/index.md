@@ -13,12 +13,15 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 不重製 guideline 圖表或 recommendation table。
 
+亦可依臨床主題瀏覽：[ATTR-CM 專屬指引](./amyloidosis/)、[心肌病變與鑑別診斷](./cardiomyopathies/)、[心衰竭相關指引](./heart-failure/)。
+
 ## 台灣本土共識文件
 
-以下收錄三份與 ATTR-CM／cardiac amyloidosis 臨床辨識或診療相關的台灣本土共識文件，包括一份 HCM 鑑別診斷相關共識；完整說明見下方對應年份區塊。
+以下收錄四份與 ATTR-CM／cardiac amyloidosis 臨床辨識或診療相關的台灣本土共識文件，包括 HCM 與 Fabry 鑑別診斷相關共識；完整說明見下方對應年份區塊。
 
 - **2026｜HCM 專家共識（ATTR-CM 鑑別診斷相關）** 由中華民國心臟學會（TSOC）制定，將 cardiac amyloidosis（ATTR/AL）列為重要 HCM phenocopy，並在 HCM 診斷流程中建議排除相關擬似疾病（整體診斷流程為 Class I）；此文件並非 ATTR-CM 專屬指引。
 - **2025｜99mTc-PYP scintigraphy 更新共識** 由中華民國心臟學會（TSOC）與中華民國核醫學學會（SNMROC）共同制定，聚焦 PYP acquisition、SPECT/CT、3-hour imaging、判讀與 AL 排除。
+- **2024｜Fabry disease 專家共識更新（鑑別診斷相關）** 由 TSOC 制定，涵蓋 Fabry disease 的診斷與器官侵犯評估，提供台灣晚發型 Fabry 的臨床背景。
 - **2023｜Cardiac Amyloidosis 診斷與治療專家共識** 由中華民國心臟學會（TSOC）發布，涵蓋 red flags、AL/ATTR 鑑別、影像、biopsy、genetic testing 與治療。
 
 <a href="https://www.tsoc.org.tw/" target="_blank" rel="noopener noreferrer">中華民國心臟學會（TSOC）↗</a> ｜ <a href="https://www.snm.org.tw/" target="_blank" rel="noopener noreferrer">中華民國核醫學學會（SNMROC）↗</a>
@@ -74,6 +77,19 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 - <a href="https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/heart-failure/" target="_blank" rel="noopener noreferrer">ESC 官方 guideline 頁面 ↗</a>
 
+### ACC｜2026 HFpEF Expert Consensus Decision Pathway
+
+**正式名稱：** Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus Decision Pathway  
+**發布機構：** American College of Cardiology（ACC）  
+**文件類型：** Expert Consensus Decision Pathway  
+**期刊：** JACC. 2026;88(15):1817–1846  
+**DOI：** 10.1016/j.jacc.2026.06.018
+
+以 HFpEF 的臨床辨識、診斷評估、共病與長期管理為主。強調應評估可能呈現相似心衰症狀的心臟及非心臟疾病；心臟類澱粉沉積症與 HCM、Fabry 等均屬需注意的鑑別情境。此文件並非 ATTR-CM 專屬指引。
+
+- <a href="https://www.jacc.org/doi/10.1016/j.jacc.2026.06.018" target="_blank" rel="noopener noreferrer">JACC 原始文件 ↗</a>
+- <a href="https://pubmed.ncbi.nlm.nih.gov/42494134/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
+
 ## 2025
 
 ### ACC Concise Clinical Guidance｜ATTR-CM Evaluation and Management
@@ -120,6 +136,23 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 - <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701493/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a>
 - <a href="https://pubmed.ncbi.nlm.nih.gov/39776923/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
+
+## 2024
+
+### 台灣｜2024 Update of the TSOC Expert Consensus of Fabry Disease
+
+**發布機構：** 中華民國心臟學會（TSOC）  
+**文件類型：** Expert Consensus Update（Fabry disease 專屬共識）  
+**期刊：** Acta Cardiol Sin. 2024;40(5):544–568  
+**DOI：** 10.6515/ACS.202409_40(5).20240731A
+
+本土 Fabry disease 診斷、心臟與其他器官侵犯評估、治療及追蹤的參考文件。晚發型 Fabry 在台灣具重要性，GLA IVS4+919G>A 變異患者可能以心臟表現為主。
+
+與 ATTR-CM 鑑別時，無法解釋的心室壁增厚不應直接等同 HCM。Fabry 相關生化及基因檢查依性別與臨床情境安排，並與影像及心臟外線索整合判讀。此文件不是 ATTR-CM 專屬指引。
+
+- <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11413953/" target="_blank" rel="noopener noreferrer">PMC 原始全文 ↗</a>
+- <a href="https://pubmed.ncbi.nlm.nih.gov/39308653/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
+- [本站｜不明原因左心室增厚的鑑別診斷](/attr-cm-clinical-resource/clinical-topics/lv-wall-thickening/)
 
 ## 2023
 

@@ -93,6 +93,18 @@ export default defineConfig({
             {
               label: '依年份瀏覽',
               link: '/guidelines/'
+            },
+            {
+              label: 'ATTR-CM 專屬指引',
+              link: '/guidelines/amyloidosis/'
+            },
+            {
+              label: '心肌病變與鑑別診斷',
+              link: '/guidelines/cardiomyopathies/'
+            },
+            {
+              label: '心衰竭相關指引',
+              link: '/guidelines/heart-failure/'
             }
           ]
         },

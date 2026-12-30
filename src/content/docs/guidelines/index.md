@@ -9,7 +9,7 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 每一筆均標示文件類型，避免把 Clinical Practice Guideline、Clinical Guidance、Expert Consensus 與 Position Statement 視為相同 evidence level。本區僅提供重點導覽與原始來源連結；實際臨床決策請以原始文件及最新更新為準。
 
-更新日期：2026-09-09
+更新日期：2026-12-31
 
 不重製 guideline 圖表或 recommendation table。
 
@@ -24,6 +24,29 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 <a href="https://www.tsoc.org.tw/" target="_blank" rel="noopener noreferrer">中華民國心臟學會（TSOC）↗</a> ｜ <a href="https://www.snm.org.tw/" target="_blank" rel="noopener noreferrer">中華民國核醫學學會（SNMROC）↗</a>
 
 ## 2026
+
+### ASE｜2026 成人遺傳性心肌病變多模態心血管影像指引
+
+**正式名稱：** Guidelines for the Multimodality Cardiovascular Imaging of Adult Patients with Genetic Cardiomyopathies  
+**發布機構：** American Society of Echocardiography（ASE），與美洲心臟學會心血管影像學會及巴西心臟學會心血管影像部門合作  
+**文件類型：** Multimodality Imaging Guideline  
+**發布日期：** 2026-12-04  
+**期刊：** Woo A, Doan TT, et al. *J Am Soc Echocardiogr.* 2026;39(12):1103–1145  
+**DOI：** 10.1016/j.echo.2026.09.003
+
+**與 ATTR-CM 相關的重點：**
+
+- **影像鑑別（p.1107 起）：** 對於左心室壁增厚的表型，整合肥厚分布、LVOT obstruction、longitudinal strain 及舒張功能，以區分 HCM、Fabry disease、Danon disease 與 ATTRv 等病因。
+- **ATTRv 專節（pp.1127–1132）：** 常見向心性壁增厚，亦可能伴隨右心室壁、瓣膜及心房中隔增厚；GLS 可呈 apical sparing，限制型充填較常見於進展期。
+- **TDI 5-5-5 sign：** s′、e′、a′ 均低於 5 cm/s 是提示線索，早期疾病可能未出現，不能用來排除 cardiac amyloidosis。
+- **確診定位：** Echo 與 CMR 提供影像線索，不能單憑影像表現完成類澱粉分型。原文說明單株蛋白篩檢陰性後骨顯像可支持非侵入性 ATTR-CM 診斷；若仍有疑義，需依臨床情況評估切片。TTR 基因檢測用於區分遺傳型。
+- **追蹤（p.1132）：** 文件建議 TTR amyloid cardiomyopathy 每 6–12 個月以 Echo 評估壁厚、收縮及舒張功能的變化。
+
+**適用範圍：** 本指引以成人遺傳性心肌病變為主，ATTR 章節聚焦 ATTRv；並非 ATTRwt-CM 專屬診療指引。台灣臨床 PYP 判讀與 AL 排除仍應參照相應的 cardiac amyloidosis 共識。
+
+- <a href="https://www.asecho.org/guideline/multimodality-cardiovascular-imaging-of-adult-patients-with-genetic-cardiomyopathies/" target="_blank" rel="noopener noreferrer">ASE｜官方指引頁面 ↗</a>
+- <a href="https://www.asecho.org/wp-content/uploads/2026/12/Multimodality-Cardiovascular-Imaging-of-Adult-Patients-with-Genetic-Cardiomyopathies.pdf" target="_blank" rel="noopener noreferrer">ASE｜指引全文（PDF） ↗</a>
+- <a href="https://pubmed.ncbi.nlm.nih.gov/43132478/" target="_blank" rel="noopener noreferrer">PubMed ↗</a> ｜ [期刊 DOI](https://doi.org/10.1016/j.echo.2026.09.003)
 
 ### 台灣｜2026 TSOC Expert Consensus Recommendations on Hypertrophic Cardiomyopathy
 

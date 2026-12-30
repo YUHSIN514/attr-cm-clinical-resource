@@ -49,6 +49,15 @@ export default defineConfig({
           ]
         },
         {
+          label: '臨床專題',
+          items: [
+            {
+              label: '不明原因左心室增厚',
+              link: '/clinical-topics/lv-wall-thickening/'
+            }
+          ]
+        },
+        {
           label: '篩檢工具',
           items: [
             {

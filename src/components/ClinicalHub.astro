@@ -28,7 +28,7 @@ const extra = [
   ['瓣膜疾病／TEER', 'screening-referral/valvular-teer/'],
 ];
 ---
-<div class="clinical-hub" data-base={base} data-pagefind-ignore>
+<div class="clinical-hub not-content" data-base={base} data-pagefind-ignore>
   <nav class="hub-nav" aria-label="首頁快捷導覽">
     <a href={base} aria-current="page">首頁</a>
     <a href={link('clinical-topics/lv-wall-thickening/')}>臨床專題</a>
@@ -148,6 +148,7 @@ const extra = [
   }
 </script>
 <style>
+  :global(html:has(.clinical-hub)) { --sl-content-width: 78rem; }
   :global(html:has(.clinical-hub) #_top) { display: none; }
   :global(html:has(.clinical-hub) .content-panel) { border: 0; }
   .clinical-hub {

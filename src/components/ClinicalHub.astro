@@ -1,0 +1,208 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const link = (path: string) => base + path;
+const cards = [
+  { title: '臨床專題', description: '不明原因左心室增厚、HCM、Fabry 與 ATTR-CM 鑑別。', path: 'clinical-topics/lv-wall-thickening/', icon: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M8 13h8 M8 17h8' },
+  { title: '診斷與影像', description: 'Echo、CMR、PYP 核醫影像與判讀重點。', path: 'imaging/overview/', icon: 'M3 4h18v14H3z M8 22h8 M12 18v4 M5 13l4-4 4 3 5-5' },
+  { title: '臨床案例', description: '依臨床表現查閱已發表病例與 case series。', path: 'clinical-cases/overview/', icon: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8 M22 21v-2a4 4 0 0 0-3-4 M16 3a4 4 0 0 1 0 8' },
+  { title: '篩檢工具', description: '臨床預測工具、風險計分及 AI 輔助篩檢。', path: 'screening-referral/overview/', icon: 'M9 4H5v18h14V4h-4 M9 2h6v4H9z M8 12l2 2 4-4 M8 18l2 2 4-4' },
+  { title: '指引與共識', description: '台灣、國際 ATTR-CM、心肌病變及心衰竭指引。', path: 'guidelines/', icon: 'M12 6C9 3 5 3 2 4v16c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2z M12 6v16' },
+  { title: '研究與文獻', description: '臨床試驗、觀察研究、診斷研究與原始文獻連結。', path: 'research/', icon: 'M12 2 2 7l10 5 10-5z M2 12l10 5 10-5 M2 17l10 5 10-5' },
+];
+const recent = [
+  ['2026 ASE 遺傳性心肌病變影像指引', 'guidelines/#2026'],
+  ['左心室增厚的鑑別診斷', 'clinical-topics/lv-wall-thickening/'],
+  ['2024 TSOC Fabry 專家共識', 'guidelines/#2024'],
+  ['2026 TSOC HCM 專家共識', 'guidelines/cardiomyopathies/'],
+];
+const common = [
+  ['ATTR-CM 計分工具', 'screening-referral/calculator/'],
+  ['2025 台灣 PYP 判讀共識', 'guidelines/#2025'],
+  ['AI 輔助篩檢', 'screening-referral/ai-screening/'],
+  ['國際照護模式', 'care-models/overview/'],
+];
+const extra = [
+  ['歷史發展', 'history/overview/'],
+  ['基因與 TTR 變異', 'genetics/overview/'],
+  ['治療與台灣健保', 'treatment-reimbursement/tafamidis-taiwan-nhi/'],
+  ['瓣膜疾病／TEER', 'screening-referral/valvular-teer/'],
+];
+---
+<div class="clinical-hub" data-base={base} data-pagefind-ignore>
+  <nav class="hub-nav" aria-label="首頁快捷導覽">
+    <a href={base} aria-current="page">首頁</a>
+    <a href={link('clinical-topics/lv-wall-thickening/')}>臨床專題</a>
+    <a href={link('clinical-cases/overview/')}>臨床案例</a>
+    <a href={link('guidelines/')}>指引與共識</a>
+    <a href={link('research/')}>研究與文獻</a>
+  </nav>
+  <h1 class="hub-title">ATTR-CM 臨床資源庫</h1>
+  <form class="hub-search" role="search" aria-label="臨床資源搜尋">
+    <div class="hub-input">
+      <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+      <input type="search" name="q" aria-label="搜尋疾病、指引、影像、病例或文獻" placeholder="搜尋疾病、指引、影像、病例或文獻…" required />
+    </div>
+    <button type="submit">搜尋</button>
+  </form>
+  <div class="hub-keywords">
+    <span>建議搜尋：</span>
+    {['PYP', 'Fabry', 'HCM', 'CTS', 'AI ECG'].map(keyword => <button type="button" data-keyword={keyword}>{keyword}</button>)}
+  </div>
+  <section class="hub-results" hidden aria-label="搜尋結果">
+    <div class="hub-results-head"><p class="hub-status" role="status" aria-live="polite"></p><button class="hub-clear" type="button">清除搜尋</button></div>
+    <ul class="hub-matches"></ul>
+  </section>
+  <h2 class="hub-heading">依臨床問題查詢</h2>
+  <div class="hub-grid">
+    {cards.map(card => (
+      <a class="hub-card" href={link(card.path)}>
+        <span class="hub-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={card.icon}/></svg></span>
+        <span class="hub-card-text"><strong>{card.title}</strong><span>{card.description}</span></span>
+      </a>
+    ))}
+  </div>
+  <div class="hub-panels">
+    {[{ title: '近期收錄與更新', items: recent }, { title: '常用資源', items: common }].map(panel => (
+      <section class="hub-panel">
+        <h2>{panel.title}</h2>
+        <ul>{panel.items.map(([label, path]) => <li><a href={link(path)}>{label}<span aria-hidden="true">›</span></a></li>)}</ul>
+      </section>
+    ))}
+  </div>
+  <section class="hub-extra">
+    <h2 class="hub-heading">其他資源</h2>
+    <div>{extra.map(([label, path]) => <a href={link(path)}>{label}<span aria-hidden="true"> ›</span></a>)}</div>
+  </section>
+  <footer class="hub-footer">
+    <strong>編輯原則</strong>
+    <p>本站為 source-first clinical reference，依臨床問題整理，非依產品或品牌分類。區分研究類型、原始文獻與摘要；臨床決策請參照原始文獻及最新指引。</p>
+  </footer>
+</div>
+<script>
+  type Match = { data: () => Promise<{ url: string; meta: Record<string, string>; excerpt: string; sub_results?: { url: string; title: string; excerpt: string }[] }> };
+  type SearchAPI = { search: (query: string) => Promise<{ results: Match[] }> };
+  const hub = document.querySelector<HTMLElement>('.clinical-hub');
+  if (hub) {
+    const base = hub.dataset.base || '/';
+    const form = hub.querySelector<HTMLFormElement>('.hub-search')!;
+    const field = form.querySelector<HTMLInputElement>('input')!;
+    const panel = hub.querySelector<HTMLElement>('.hub-results')!;
+    const status = hub.querySelector<HTMLElement>('.hub-status')!;
+    const list = hub.querySelector<HTMLUListElement>('.hub-matches')!;
+    let index: Promise<SearchAPI> | undefined;
+    let sequence = 0;
+    const clean = (value: string) => new DOMParser().parseFromString(value, 'text/html').body.textContent || '';
+    const destination = (value: string) => {
+      const url = new URL(value, location.origin);
+      if (url.origin !== location.origin) return base;
+      const path = url.pathname.startsWith(base) ? url.pathname : base + url.pathname.replace(/^\/+/, '');
+      return path + url.search + url.hash;
+    };
+    async function search(query: string) {
+      const q = query.trim();
+      if (!q) return;
+      const ticket = ++sequence;
+      panel.hidden = false;
+      list.replaceChildren();
+      status.textContent = '搜尋中…';
+      try {
+        const modulePath = base + 'pagefind/pagefind.js';
+        index ??= import(/* @vite-ignore */ modulePath) as Promise<SearchAPI>;
+        const pagefind = await index;
+        const response = await pagefind.search(q);
+        const matches = await Promise.all(response.results.slice(0, 20).map(result => result.data()));
+        if (ticket !== sequence) return;
+        status.textContent = matches.length ? '「' + q + '」找到 ' + response.results.length + ' 個頁面' + (response.results.length > 20 ? '（顯示前 20 個）' : '') : '沒有找到「' + q + '」，試試其他關鍵字。';
+        for (const match of matches) {
+          const item = document.createElement('li');
+          const title = document.createElement('a');
+          const section = match.sub_results?.find(x => x.url.includes('#'));
+          title.href = destination(section?.url || match.url);
+          title.textContent = match.meta.title || section?.title || '閱讀相關內容';
+          const excerpt = document.createElement('p');
+          excerpt.textContent = clean(section?.excerpt || match.excerpt || '');
+          item.append(title, excerpt);
+          list.append(item);
+        }
+      } catch {
+        if (ticket !== sequence) return;
+        index = undefined;
+        status.textContent = '搜尋暫時無法載入。請試用頁首的站內搜尋，或從下方分類查詢。';
+      }
+    }
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      void search(field.value);
+    });
+    hub.querySelectorAll<HTMLButtonElement>('[data-keyword]').forEach(button => button.addEventListener('click', () => {
+      field.value = button.dataset.keyword || '';
+      void search(field.value);
+    }));
+    hub.querySelector('.hub-clear')?.addEventListener('click', () => {
+      ++sequence;
+      panel.hidden = true;
+      list.replaceChildren();
+      field.value = '';
+      field.focus();
+    });
+  }
+</script>
+<style>
+  :global(html:has(.clinical-hub) #_top) { display: none; }
+  :global(html:has(.clinical-hub) .content-panel) { border: 0; }
+  .clinical-hub {
+    --hub-ink: #10263d; --hub-muted: #43556a; --hub-card: #eaf4f6; --hub-line: #cbdde4; --hub-head: #e2eef4; --hub-accent: #167c7b; --hub-surface: #fff;
+    max-width: 78rem; margin: 0 auto; padding: 0 0 2rem; color: var(--hub-ink);
+  }
+  :global([data-theme="dark"]) .clinical-hub {
+    --hub-ink: #e7f2f8; --hub-muted: #bed0db; --hub-card: #192e3b; --hub-line: #385663; --hub-head: #253b4a; --hub-accent: #68c9c6; --hub-surface: #14222d;
+  }
+  .hub-nav { display: flex; justify-content: flex-end; gap: 1.4rem; flex-wrap: wrap; padding: 0 0 .8rem; border-bottom: 1px solid var(--hub-line); }
+  .hub-nav a { font-size: .88rem; font-weight: 650; color: var(--hub-ink); text-decoration: none; }
+  .hub-nav a[aria-current] { color: var(--hub-accent); border-bottom: 2px solid var(--hub-accent); }
+  .hub-title { font-size: clamp(2rem, 4vw, 3.5rem); letter-spacing: -.035em; line-height: 1.2; color: var(--hub-ink); margin: 2rem 0 1.55rem; font-weight: 750; }
+  .hub-search { display: flex; gap: .85rem; align-items: stretch; margin: 0; }
+  .hub-input { display: flex; align-items: center; gap: .75rem; border: 1px solid var(--hub-muted); border-radius: .45rem; padding: .65rem 1rem; flex: 1; min-width: 0; background: var(--hub-surface); }
+  .hub-input:focus-within { outline: 2px solid var(--hub-accent); outline-offset: 2px; }
+  .hub-input svg { color: var(--hub-muted); flex-shrink: 0; }
+  .hub-input input { width: 100%; min-width: 0; outline: none; border: 0; padding: .3rem 0; background: transparent; color: var(--hub-ink); font: inherit; font-size: 1rem; }
+  .hub-input input::placeholder { color: var(--hub-muted); }
+  .hub-search button { border: 0; border-radius: .45rem; padding: .75rem clamp(1rem, 3.5vw, 2.6rem); background: #167c7b; color: white; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+  .hub-keywords { display: flex; gap: .25rem .7rem; align-items: center; flex-wrap: wrap; margin: .75rem 0 2rem; color: var(--hub-muted); font-size: .92rem; }
+  .hub-keywords button { padding: .1rem .5rem; border: 0; color: var(--hub-accent); background: transparent; font: inherit; font-weight: 600; cursor: pointer; }
+  .hub-keywords button:hover { text-decoration: underline; }
+  .hub-heading { border-left: 5px solid var(--hub-accent); padding-left: .75rem; font-size: 1.55rem; color: var(--hub-ink); line-height: 1.25; margin: 1.8rem 0 1.2rem; }
+  .hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
+  .hub-card { display: flex; align-items: center; gap: .9rem; background: var(--hub-card); padding: 1.2rem 1rem; min-height: 7.3rem; border: 1px solid transparent; border-radius: .7rem; color: var(--hub-ink); text-decoration: none; transition: border-color .15s, transform .15s; }
+  .hub-card:hover { border-color: var(--hub-accent); transform: translateY(-2px); }
+  .hub-icon { flex: 0 0 3.2rem; padding-right: .75rem; border-right: 1px solid var(--hub-line); display: flex; align-items: center; }
+  .hub-icon svg { width: 100%; max-width: 2.8rem; height: auto; }
+  .hub-card-text { display: block; min-width: 0; }
+  .hub-card-text strong { display: block; font-size: 1.18rem; color: var(--hub-ink); margin-bottom: .33rem; line-height: 1.3; }
+  .hub-card-text > span { display: block; color: var(--hub-muted); font-size: .88rem; line-height: 1.5; }
+  .hub-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+  .hub-panel { border: 1px solid var(--hub-line); border-radius: .65rem; overflow: hidden; background: var(--hub-surface); }
+  .hub-panel h2 { font-size: 1.3rem; margin: 0; padding: .7rem 1rem; background: var(--hub-head); color: var(--hub-ink); }
+  .hub-panel ul, .hub-results ul { list-style: none; margin: 0; padding: 0 1rem; }
+  .hub-panel li, .hub-results li { margin: 0; border-bottom: 1px solid var(--hub-line); }
+  .hub-panel li:last-child, .hub-results li:last-child { border-bottom: 0; }
+  .hub-panel a { display: flex; justify-content: space-between; align-items: center; gap: .7rem; padding: .8rem 0; color: var(--hub-ink); text-decoration: none; font-size: .96rem; line-height: 1.5; }
+  .hub-panel a:hover { color: var(--hub-accent); }
+  .hub-panel a span { font-size: 1.4rem; line-height: 1; }
+  .hub-extra > div { display: flex; flex-wrap: wrap; gap: .55rem; }
+  .hub-extra a { padding: .45rem .75rem; border: 1px solid var(--hub-line); border-radius: .4rem; color: var(--hub-accent); text-decoration: none; font-size: .88rem; }
+  .hub-footer { border-top: 1px solid var(--hub-line); color: var(--hub-muted); margin-top: 2.4rem; padding-top: 1rem; font-size: .83rem; }
+  .hub-footer p { margin: .35rem 0 0; line-height: 1.6; }
+  .hub-results { border: 1px solid var(--hub-line); margin: 0 0 1.5rem; border-radius: .65rem; background: var(--hub-surface); }
+  .hub-results[hidden] { display: none; }
+  .hub-results-head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .75rem 1rem; background: var(--hub-head); }
+  .hub-status { margin: 0; font-weight: 600; }
+  .hub-clear { font: inherit; font-size: .8rem; border: 0; color: var(--hub-accent); background: transparent; cursor: pointer; }
+  .hub-results li { padding: .85rem 0; }
+  .hub-results li a { color: var(--hub-accent); font-weight: 650; }
+  .hub-results li p { margin: .25rem 0 0; color: var(--hub-muted); font-size: .9rem; }
+  .clinical-hub :is(a, button):focus-visible { outline: 2px solid var(--hub-accent); outline-offset: 3px; }
+  @media (max-width: 900px) { .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 570px) { .hub-nav { justify-content: flex-start; gap: .55rem 1rem; } .hub-title { margin-top: 1.4rem; } .hub-grid, .hub-panels { grid-template-columns: 1fr; } .hub-card { min-height: 5.7rem; } .hub-search { gap: .45rem; } .hub-input { padding: .45rem .6rem; gap: .35rem; } .hub-input input { font-size: .9rem; } .hub-search button { padding: .65rem .85rem; } .hub-heading { font-size: 1.35rem; } }
+  @media (prefers-reduced-motion: reduce) { .hub-card { transition: none; } }
+</style>

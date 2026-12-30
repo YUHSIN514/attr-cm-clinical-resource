@@ -3,8 +3,6 @@ title: Tafamidis｜台灣健保給付
 description: Tafamidis 台灣全民健康保險官方給付來源。
 ---
 
-# Tafamidis｜台灣健保給付
-
 **主管機關：** 衛生福利部中央健康保險署  
 **公告內容：** 公告暫予支付含 tafamidis 成分藥品 Vyndamax soft capsules 61 mg 及其藥品給付規定  
 **公告文號：** 健保審字第 1130670151 號公告｜2024-01-15

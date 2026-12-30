@@ -3,8 +3,6 @@ title: HCM × hereditary ATTR-CM coexistence
 description: 2026 European Heart Journal - Case Reports publication on coexistence of hereditary ATTR-CM and sarcomeric HCM.
 ---
 
-# HCM × hereditary ATTR-CM coexistence
-
 **2026｜*European Heart Journal - Case Reports***  
 *Coexistence of hereditary transthyretin amyloid cardiomyopathy and sarcomeric hypertrophic cardiomyopathy: a multimodality imaging and genetic case report*
 

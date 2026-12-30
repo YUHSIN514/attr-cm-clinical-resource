@@ -3,8 +3,6 @@ title: 指引與共識
 description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文件，依發布時間由新到舊排列。
 ---
 
-# 指引與共識
-
 本區整理與 ATTR-CM（transthyretin amyloid cardiomyopathy）／cardiac amyloidosis 相關的重要國際與台灣文件，依發布時間由新到舊排列。
 
 每一筆均標示文件類型，避免把 Clinical Practice Guideline、Clinical Guidance、Expert Consensus 與 Position Statement 視為相同 evidence level。本區僅提供重點導覽與原始來源連結；實際臨床決策請以原始文件及最新更新為準。

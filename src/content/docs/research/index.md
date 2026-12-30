@@ -3,8 +3,6 @@ title: 研究與文獻
 description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩檢研究，以及 conference evidence 的索引。
 ---
 
-# 研究與文獻
-
 本區收錄以 **研究族群、方法與研究問題** 為核心的 ATTR-CM evidence，避免與「臨床案例」重複。每篇附重點摘要。
 
 ## Randomized Clinical Trials

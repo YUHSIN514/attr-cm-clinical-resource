@@ -3,8 +3,6 @@ title: Taiwan｜PYP diagnostic pitfall
 description: 2023 case report of a young adult with Grade 3 PYP uptake in whom ATTR-CM was ultimately excluded.
 ---
 
-# Taiwan｜PYP diagnostic pitfall
-
 **2023｜*European Heart Journal - Case Reports***  
 *Pitfalls for the non-invasive diagnosis of wild-type transthyretin amyloid cardiomyopathy in a young adult: a case report*
 

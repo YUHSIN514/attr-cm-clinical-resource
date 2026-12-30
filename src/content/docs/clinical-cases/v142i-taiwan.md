@@ -3,8 +3,6 @@ title: Taiwan｜V142I hereditary ATTR-CM
 description: 2024 Taiwan case report of hereditary transthyretin amyloid cardiomyopathy with a Val142Ile mutation.
 ---
 
-# Taiwan｜V142I hereditary ATTR-CM
-
 **2024｜*Acta Cardiologica Sinica***  
 *Hereditary Transthyretin Amyloid Cardiomyopathy with Val142Ile Mutation in Taiwan: A Case Report*
 

@@ -3,8 +3,6 @@ title: 臨床案例
 description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與 case series。
 ---
 
-# 臨床案例
-
 公開發表的 ATTR-CM 病例與案例系列。依臨床表現、診斷線索與發表年份整理；可直接閱讀病例摘要及原始文獻，亦可展開既有詳細紀錄。初步收錄案件尚待核對全文，不作為臨床診斷建議。
 
 <div id="case-filters" hidden>

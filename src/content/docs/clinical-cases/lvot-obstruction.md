@@ -3,8 +3,6 @@ title: Johns Hopkins｜Cardiac Amyloidosis with LVOT Obstruction
 description: 2025 JACC Case Reports case series of cardiac amyloidosis presenting with an obstructive hypertrophic phenotype.
 ---
 
-# Johns Hopkins｜Cardiac Amyloidosis with LVOT Obstruction
-
 **Gupta V, et al. *JACC: Case Reports*. 2025.**  
 7-patient case series：3 ATTR-CM、4 AL-CM；病例最初皆以 HOCM phenotype 呈現。
 

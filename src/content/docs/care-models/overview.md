@@ -3,8 +3,6 @@ title: 國際照護模式
 description: 已公開的 amyloidosis care / referral models 與跨院照護架構。
 ---
 
-# 國際照護模式
-
 本頁集中整理已公開的 amyloidosis multidisciplinary care、referral network 與 hub-and-spoke models；與 ATTR-CM screening score 分開呈現。
 
 ## Canada｜Amyloidosis Program of Calgary（APC）

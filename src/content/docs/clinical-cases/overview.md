@@ -5,7 +5,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 公開發表的 ATTR-CM 病例與案例系列。依臨床表現、診斷線索與發表年份整理；可直接閱讀病例摘要及原始文獻，亦可展開既有詳細紀錄。初步收錄案件尚待核對全文，不作為臨床診斷建議。
 
-<aside class="detective-intro"><strong>臨床偵探：每個案件問五個問題</strong><p>報案 → 第一嫌犯 → 對不上的線索 → 關鍵證據 → 回頭檢討。先看病例摘要，也可展開每則案例的偵探討論，逐題思考。診斷不一定只有一個病因。</p><p>每則案例另列「案件線索｜Red Flags」，方便快速瀏覽。疾病警訊與非典型診斷發現分開呈現；不是正式計分，不代表每一項都具有診斷特異性。參考 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10346051/" target="_blank" rel="noopener noreferrer">TSOC 2023 Table 3</a> 與 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8060056/" target="_blank" rel="noopener noreferrer">ESC 2021 Table 5</a>。</p><p>五問為個人學習架構；未記載的就醫科別、初診或病程不自行補寫。初步收錄案例暫列追問，待全文核對。</p></aside>
+「案件線索｜Red Flags」區分疾病警訊與其他診斷發現，供快速查閱，不是正式計分。參考 [TSOC 2023 Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10346051/) 與 [ESC 2021 Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8060056/)。診斷回顧為學習筆記，未記載的病程或初診不自行補寫。
 
 <div id="case-filters" hidden>
 <label for="case-search"><strong>搜尋案例</strong></label>
@@ -47,16 +47,6 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">初步收錄：以下為閱讀全文時的討論問題，尚未核對病程與結果，不填寫推定答案。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><p>手術前因何就醫、經過哪些科別？先從全文確認手術適應症。</p></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><p>手術原本要處理的心臟疾病是什麼？</p></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><p>心房檢體發現 amyloid 後，是否有心室受累的證據？</p></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><p>原文如何確認沉積蛋白及心室病變？局部心房沉積不能直接等同 ATTR-CM。</p></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><p>若手術前已有心室影像或心衰竭線索，哪些值得重新檢視？</p></li></ol>
-</details>
-
 <div class="case-sources" aria-label="原始文獻"><a href="https://www.jacc.org/doi/10.1016/j.jaccas.2026.109925" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
 
 </section>
@@ -80,16 +70,6 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 **文獻狀態：** 題名與連結初步收錄，全文病例數據待核對  
 **臨床啟示：** 報告 ATTRwt-CM 合併 18F-FDG／13N-ammonia cardiac PET 陽性表現。**教學重點：PET 訊號不具 ATTR 特異性，需回到整體臨床與標準診斷流程。**
 
-</details>
-
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">初步收錄：以下為閱讀全文時的討論問題，尚未核對病程與結果，不填寫推定答案。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><p>為何安排 cardiac PET？首診科別與症狀待查。</p></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><p>PET 檢查當時主要懷疑什麼病因？</p></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><p>PET 陽性能否解釋整個心臟表型？</p></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><p>原始文獻用了什麼標準確認 ATTRwt？PET 訊號本身無法分型。</p></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><p>初次影像評估時，有哪些其他線索可一起檢視？</p></li></ol>
 </details>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://www.sciencedirect.com/science/article/pii/S2666084926027026" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
@@ -117,16 +97,6 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">初步收錄：以下為閱讀全文時的討論問題，尚未核對病程與結果，不填寫推定答案。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><p>最早的腸胃道症狀是什麼？先就診何科？</p></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><p>初期是否優先考慮腸胃道疾病？需確認原文。</p></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><p>何時出現難以用單一腸胃病因解釋的心臟或全身線索？</p></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><p>PYP 結果不明確後，作者如何運用基因、組織或其他檢查釐清？</p></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><p>早期是否有家族史、自主神經或其他心臟外表現可詢問？</p></li></ol>
-</details>
-
 <div class="case-sources" aria-label="原始文獻"><a href="https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1928392/full" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
 
 </section>
@@ -150,16 +120,6 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 **文獻狀態：** 題名與連結初步收錄，全文病例數據待核對  
 **臨床啟示：** 以自主神經病變為重要臨床線索的 hereditary ATTR 心臟類澱粉沉積症延遲診斷案例。**教學重點：心臟外症狀可能早於典型心臟表現。**
 
-</details>
-
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">初步收錄：以下為閱讀全文時的討論問題，尚未核對病程與結果，不填寫推定答案。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><p>自主神經症狀如何出現？其就醫順序為何？</p></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><p>最初被認為是哪種自主神經疾病？</p></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><p>什麼臨床表現讓單一神經病因不足以解釋病程？</p></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><p>全文是否記載心臟受累、蛋白分型及基因證據？</p></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><p>若回到最早的神經症狀，哪些家族史與跨器官線索值得問？</p></li></ol>
 </details>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.3390/jcdd13100523" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
@@ -187,16 +147,6 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">初步收錄：以下為閱讀全文時的討論問題，尚未核對病程與結果，不填寫推定答案。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><p>最初如何呈現 HFpEF？首診與反覆就醫經過待查。</p></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><p>當時 HFpEF 的推定病因是什麼？</p></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><p>治療反應、影像或心臟外表現有何不一致？</p></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><p>原文以哪些檢查確定 ATTRwt-CM？</p></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><p>若較早檢視 HFpEF 的病因，有哪些 red flags 值得問？</p></li></ol>
-</details>
-
 <div class="case-sources" aria-label="原始文獻"><a href="https://journals.viamedica.pl/medical_research_journal/article/download/111988/88899" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
 
 </section>
@@ -220,16 +170,6 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 **文獻狀態：** 題名與連結初步收錄，全文病例數據待核對  
 **臨床啟示：** ATTR-CM 以 apical HCM phenotype、apical aneurysm 與 refractory atrial arrhythmias 表現。**教學重點：非典型肥厚型態及心律不整不應排除浸潤性心肌病。**
 
-</details>
-
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">初步收錄：以下為閱讀全文時的討論問題，尚未核對病程與結果，不填寫推定答案。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><p>首發是心律不整、心衰竭或其他症狀？待查。</p></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><p>心尖型 HCM 是否為最初診斷，仍須確認。</p></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><p>心尖動脈瘤與難治性心律不整之外，還有哪些線索支持其他病因？</p></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><p>原文用哪些證據確認 ATTR-CM，是否也評估 HCM 並存？</p></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><p>何時應重新檢視心尖肥厚與心律不整的病因？</p></li></ol>
 </details>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://link.springer.com/article/10.1007/s42399-026-02750-9" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
@@ -257,16 +197,6 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 **文獻狀態：** 題名與連結初步收錄，全文病例數據待核對  
 **臨床啟示：** 10 位 Afro-Caribbean 病人的 ATTR-CM case series。**教學重點：關注不同族群與醫療可近性下的辨識及診斷問題；不能由小型案例系列推估盛行率。**
 
-</details>
-
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">初步收錄：以下為閱讀全文時的討論問題，尚未核對病程與結果，不填寫推定答案。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><p>這 10 例各自如何進入照護體系？不可視作單一患者。</p></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><p>各例最初診斷及就醫障礙為何？</p></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><p>哪些案例呈現診斷或轉介延遲？</p></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><p>原文記載哪些確診方式及分型？</p></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><p>不同病例是否有共同的辨識、轉介或可近性問題？</p></li></ol>
 </details>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://www.jacc.org/doi/10.1016/j.jaccas.2026.109013" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
@@ -301,15 +231,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>84 歲男性，進行性活動喘；既有右位心及完全內臟反位。首診科別未載於現有摘要。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>既有結構性心臟異常及高血壓可解釋部分表現；這是回顧的合理假設，不等於原文逐項列出的初診診斷。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>新出現且惡化的活動喘，不能只用原有病史概括。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>Echo、CMR（ECV 41%）及 HDP 核醫影像，結合 AL 排除，原收錄報告診斷 ATTRwt-CM。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：在症狀與原有病程不相稱時，可問心臟外 red flags，重新考慮第二種心肌病因。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>既有心臟病不一定能解釋新出現或持續惡化的症狀；病程改變時，值得重新評估心肌病因。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.1016/j.jacc.2026.02.4423" target="_blank" rel="noopener noreferrer">ACC 2026 會議摘要（主要來源）↗</a><a href="https://doi.org/10.1016/j.nuclcard.2026.102964" target="_blank" rel="noopener noreferrer">Journal of Nuclear Cardiology 病例報告 ↗</a></div>
 
@@ -341,15 +263,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>76 歲男性，既有擴張型心肌病變（DCM）；初診症狀與科別未載於現有摘要。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>既有 DCM 是可考慮的解釋，不能因此排除其他病因。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>壁厚只有 8 mm、GLS 無典型心尖保留，但 PYP 達 Grade 2；各項線索不完全一致。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>報告記載 H/CL 未達門檻，最後以心肌切片確認 ATTRwt。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：心肌病因評估時，不應只用壁厚或 apical sparing 決定是否考慮 amyloid；可以重新評估病程與其他線索。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>壁厚正常、GLS 沒有心尖保留，也可能存在類澱粉沉積。此例的 PYP 與其他影像表現不完全一致，最後由切片釐清。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.1016/j.case.2026.04.009" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.case.2026.04.009 ↗</a></div>
 
@@ -380,15 +294,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>70 歲男性，急性心包膜炎；初診科別未載於現有摘要。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>心包膜炎能合理解釋胸痛，治療後也確實改善。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>胸痛改善後，GLS、LGE、ECV 48% 等浸潤性影像異常仍在，不能只歸因於心包膜炎。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>原收錄報告以 EMB 與 PYP 確認同時合併 ATTR-CM。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：症狀改善時，仍需重新檢視未被原診斷解釋的客觀異常；是否較早即可起疑需看當時已有的影像。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>胸痛改善不等於所有心臟異常都已解決。治療後仍存在的浸潤性影像，是繼續追查的理由。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.1093/ehjcr/ytag310" target="_blank" rel="noopener noreferrer">DOI 10.1093/ehjcr/ytag310 ↗</a></div>
 
@@ -419,15 +325,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>現有摘要未載明首發症狀、科別或就醫順序。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>HCM 表型可能使人優先考慮肌小節疾病，但原文診斷順序需核對。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>兩個不同心肌病相關基因變異提醒不能只以單一病因解釋。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>案例報告整合多模態影像與基因：TTR p.Ile88Leu、MYH7 p.Gly733Arg，作者判定兩病並存。基因結果仍須與表型及疾病證據整合。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：面對不典型肥厚時，可問家族史與心臟外線索；一個診斷成立後仍可評估其他病因。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>發現一種心肌病相關變異後，仍要檢視其他變異與臨床表型是否提示另一種病因。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://pubmed.ncbi.nlm.nih.gov/42483699/" target="_blank" rel="noopener noreferrer">PubMed ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13387056/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a></div>
 
@@ -458,15 +356,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>79 歲男性；現有摘要未載首發症狀及首診科別。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>PYP Grade 3 使 ATTR 成為合理考量；單株蛋白使非侵入性確診條件不成立。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>IgA-λ 單株蛋白不能由 PYP 結果解釋或忽略。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>原文報告 ATTRwt 與 AL 並存；需要組織及蛋白分型釐清，不以 PYP 或單株蛋白單獨下結論。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：在解讀 PYP 之前同步完成單株蛋白篩檢；異常時釐清 AL 可能。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>PYP 陽性並不排除 AL。單株蛋白異常是需要繼續釐清分型的理由。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.2169/internalmedicine.4526-24" target="_blank" rel="noopener noreferrer">DOI 10.2169/internalmedicine.4526-24 ↗</a></div>
 
@@ -497,15 +387,7 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>這是 7 例病例系列，不是單一患者；各病例首診症狀與科別需查原文。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>初期呈現 HOCM 表型，流出道阻塞可使 HCM 成為合理考量。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>流出道阻塞不是 HCM 專屬；系列另有 CTS、脊椎狹窄、蛋白尿或神經病變等討論線索（不代表每人都具備）。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>原報告最終為 4 例 AL 與 3 例 ATTR；各病例確診方式須回到原文。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：初次評估 LVOT obstruction 時，若表型或病史不一致，可問心臟外表現並評估其他肥厚病因。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>流出道阻塞不是 HCM 專屬。若肥厚表型與病史不一致，可再檢視心臟外表現及其他心肌病因。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://www.jacc.org/doi/full/10.1016/j.jaccas.2025.103946" target="_blank" rel="noopener noreferrer">JACC: Case Reports 原始文章 ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/40645694/" target="_blank" rel="noopener noreferrer">PubMed ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12441450/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a></div>
 
@@ -536,15 +418,7 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>60 歲男性，心室壁厚 37 mm；現有摘要未載首發症狀與首診科別。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>ATTRwt 或 HCM 都可能是鑑別；原文初診順序需核對。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>極端壁厚與非低電壓 QRS 提醒可能有其他肥厚病因，並非單靠此即可證明 HCM。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>報告作者判定 wtATTR 與 MYH6/MYH7 基因重複相關 HCM 並存；需結合病理、遺傳及臨床證據。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：在壁厚與整體表型不一致時，就可重新問家族史、評估是否存在第二病因。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>極端肥厚與不典型 ECG 表現值得評估其他病因；確認 ATTR 後仍可能有合併的 HCM。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.3389/fcvm.2025.1462523" target="_blank" rel="noopener noreferrer">DOI 10.3389/fcvm.2025.1462523 ↗</a></div>
 
@@ -575,15 +449,7 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>85 歲女性，呼吸困難漸增及下肢水腫，急性失代償心衰竭；原文未明確交代首次就診科別。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>既有 CAD 與兩年前的 PCI，加上中隔收縮異常及灌流檢查結果，原文確實記載懷疑支架內再狹窄。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>再次冠狀動脈攝影無顯著再狹窄，但 Echo 向心性肥厚、限制型充填及 ECG 相對低電壓，仍提示其他病因。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>單株蛋白評估、PYP Grade 3、心肌切片與 TTR 基因定序；確診 Val142Ile 遺傳型 ATTR-CM，家族篩檢另發現帶因女兒。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：83 歲接受 PCI 時已同時有心衰竭，值得回查當時的 Echo、ECG 與心臟外病史；不代表當時已必然能確診。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>兩年前接受 PCI 時已有心衰竭，值得回頭檢視當時的 Echo、ECG 與病史，而非認定當時必然能確診。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.6515/ACS.202401_40(1).20231020A" target="_blank" rel="noopener noreferrer">DOI 10.6515/ACS.202401_40(1).20231020A ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/38264073/" target="_blank" rel="noopener noreferrer">PubMed ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10801421/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a></div>
 
@@ -616,15 +482,7 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>30 歲男性，高血壓及末期腎病、腹膜透析，因漸進性運動喘就醫；首診科別未載於現有摘要。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>高血壓或腎病相關肥厚、心臟 amyloid 均可列入鑑別；PYP Grade 3 後 ATTR 是重要考量。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>年齡不典型、缺少典型 ECG 特徵，CMR native T1 未升高；PYP 與整體表型不相稱。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>EMB 未見類澱粉沉積，Congo red 陰性、TTR IHC 陰性，EM 未見纖維；作者排除 ATTR-CM 並討論心肌鈣化造成偽陽性的可能。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：遇到非常不典型的年齡與影像矛盾，即使 PYP 強陽性仍應注意鑑別；不可推論所有 PYP 陽性都需要切片。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>年齡、臨床表型及影像結果彼此不相稱，是進一步釐清的理由；此例不能推論所有 PYP 陽性都需要切片。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.1093/ehjcr/ytad308" target="_blank" rel="noopener noreferrer">DOI 10.1093/ehjcr/ytad308 ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/37501713/" target="_blank" rel="noopener noreferrer">PubMed ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10369205/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a></div>
 
@@ -655,15 +513,7 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>58 歲男性，快速進展 HFrEF、反覆心衰竭；首診科別未載於現有摘要。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>HFrEF 是臨床表型，不是病因。現有摘要未載最初病因判定。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>快速惡化、低血壓及 GDMT 耐受不佳提示需重新檢視病因，並非 ATTR 專屬。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>心臟移植後的原生心臟組織及 Congo red、質譜與基因檢查支持 ATTRwt。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：反覆心衰竭或低血壓影響治療時，可重新評估心肌病因與心臟外線索，但無法由摘要判定更早確診是否可行。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>反覆心衰竭、低血壓及治療耐受不佳時，可重新思考心肌病因；現有資料無法判定是否能更早確診。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.4330/wjc.v14.i12.657" target="_blank" rel="noopener noreferrer">DOI 10.4330/wjc.v14.i12.657 ↗</a></div>
 
@@ -699,15 +549,7 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>83 歲男性，數月漸進性活動喘，有高血壓病史；首診科別未明。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>HFpEF 與高血壓相關肥厚是合理考量；PYP Grade 2 後也要考慮 ATTR。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>PYP Grade 2 與游離 κ 輕鏈異常同時存在，單一 ATTR 解釋不足。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>Congo red 證實沉積，IHC 顯示 TTR 與 κ 輕鏈不同分布；TTR 基因未見突變，心外組織發現 AL。作者判定 ATTRwt 與 AL 並存。單靠多重 IHC 陽性不能普遍判定雙重沉積。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：PYP 判讀前即應完成單株蛋白篩檢；若有異常，不能因 PYP 陽性就停止分型。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>PYP 結果與單株蛋白篩檢須一起解讀。此例的心肌及心外組織提供分型證據，作者判定兩種病因並存。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://pubmed.ncbi.nlm.nih.gov/36440246/" target="_blank" rel="noopener noreferrer">PubMed ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9692213/" target="_blank" rel="noopener noreferrer">PMC 原始全文 ↗</a></div>
 
@@ -738,15 +580,7 @@ ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本�
 
 </details>
 
-<details class="case-details detective-discussion">
-<summary>偵探討論｜五個問題</summary>
-<p class="detective-note">依現有病例摘要整理；未載明處保留未知。「第一嫌犯」如非原文記載，屬合理鑑別假設；「回頭檢討」是學習討論，非對醫師的事後責難。</p>
-<ol class="detective-questions"><li><strong>報案</strong><span class="detective-prompt">病人因為什麼來？先看到哪一科？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>34 歲男性，現有摘要未載首發症狀或首診科別。</p></details></li>
-<li><strong>第一嫌犯</strong><span class="detective-prompt">當時最合理的診斷是什麼？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>年輕患者的心肌病鑑別需依表型與病史；現有摘要未載原文初診。</p></details></li>
-<li><strong>對不上的線索</strong><span class="detective-prompt">哪個發現是第一嫌犯解釋不了的？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>年齡與典型 ATTRwt 族群不符，但年齡不能單獨排除。</p></details></li>
-<li><strong>關鍵證據</strong><span class="detective-prompt">下一步查什麼？查到什麼才算破案？</span><details class="detective-answer"><summary>查看討論摘要</summary><p>原收錄報告以組織學、IHC 與 TTR 基因分析支持 ATTRwt；完整檢查細節需回查原文。</p></details></li>
-<li><strong>回頭檢討</strong><span class="detective-prompt">最早在哪一站就能起疑？當時少問了什麼？</span><details class="detective-answer"><summary>查看回顧討論</summary><p>回顧：非典型年齡時更應審慎確認蛋白分型與替代病因，不能因年齡直接排除。</p></details></li></ol>
-</details>
+<div class="case-reflection"><strong>診斷回顧</strong><p>年輕不等於排除 ATTRwt；非典型年齡更需審慎檢視組織分型與其他可能病因。</p></div>
 
 <div class="case-sources" aria-label="原始文獻"><a href="https://doi.org/10.1097/MD.0000000000025462" target="_blank" rel="noopener noreferrer">DOI 10.1097/MD.0000000000025462 ↗</a></div>
 
@@ -758,6 +592,10 @@ ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本�
 
 
 <style>
+.case-reflection { margin: .9rem 0; padding: .65rem 0 .65rem .8rem; border-left: 3px solid var(--case-accent); }
+.case-reflection strong { color: var(--case-ink); font-size: .9rem; }
+.case-reflection p { margin: .3rem 0 0; line-height: 1.65; font-size: .92rem; }
+
 .case-clues { border: 1px solid var(--case-line); border-left: 4px solid #ad6742; background: var(--case-soft); border-radius: .5rem; padding: .8rem 1rem; margin: .9rem 0 1rem; }
 .case-clues-heading { display: flex; flex-wrap: wrap; gap: .35rem .65rem; align-items: center; margin: 0 0 .65rem; }
 .case-clues-heading strong { font-size: .98rem; color: var(--case-ink); }
@@ -768,19 +606,6 @@ ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本�
 .case-clues-other { margin-top: .65rem; padding-top: .65rem; border-top: 1px solid var(--case-line); }
 .case-clues-unknown { margin: .4rem 0 0; font-size: .86rem; color: var(--sl-color-gray-2); }
 
-.detective-intro { border-left: 4px solid var(--sl-color-accent); background: var(--sl-color-accent-low); padding: 1rem 1.2rem; margin: 1.2rem 0; border-radius: .35rem; }
-.detective-intro p { margin: .45rem 0 0; font-size: .92rem; line-height: 1.6; }
-.detective-discussion { background: var(--case-soft); }
-.detective-note { font-size: .82rem; color: var(--sl-color-gray-2); margin: .7rem 0; }
-.detective-questions { padding-left: 1.55rem; margin: .65rem 0; }
-.detective-questions > li { padding: .65rem 0; border-bottom: 1px solid var(--case-line); }
-.detective-questions > li:last-child { border-bottom: 0; }
-.detective-questions > li > strong { display: block; color: var(--case-ink); }
-.detective-prompt { display: block; font-size: .9rem; margin: .25rem 0; }
-.detective-answer { margin: .35rem 0 0; }
-.detective-answer summary { font-size: .85rem; min-height: 1.5rem; }
-.detective-answer[open] summary { border: 0; padding-bottom: 0; }
-.detective-answer p, .detective-questions > li > p { margin: .4rem 0 0; line-height: 1.7; }
 
 #case-filters { border: 1px solid var(--sl-color-gray-5); border-radius: .8rem; padding: 1.2rem; margin: 1.5rem 0; }
 #case-search { display: block; box-sizing: border-box; width: 100%; margin-top: .6rem; padding: .75rem; border: 1px solid var(--sl-color-gray-3); border-radius: .4rem; background: var(--sl-color-bg); color: var(--sl-color-text); font: inherit; font-size: 1rem; }

@@ -5,7 +5,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 公開發表的 ATTR-CM 病例與案例系列。依臨床表現、診斷線索與發表年份整理；可直接閱讀病例摘要及原始文獻，亦可展開既有詳細紀錄。初步收錄案件尚待核對全文，不作為臨床診斷建議。
 
-<aside class="detective-intro"><strong>臨床偵探：每個案件問五個問題</strong><p>報案 → 第一嫌犯 → 對不上的線索 → 關鍵證據 → 回頭檢討。先看病例摘要，也可展開每則案例的偵探討論，逐題思考。診斷不一定只有一個病因。</p><p>五問為個人學習架構；未記載的就醫科別、初診或病程不自行補寫。初步收錄案例暫列追問，待全文核對。</p></aside>
+<aside class="detective-intro"><strong>臨床偵探：每個案件問五個問題</strong><p>報案 → 第一嫌犯 → 對不上的線索 → 關鍵證據 → 回頭檢討。先看病例摘要，也可展開每則案例的偵探討論，逐題思考。診斷不一定只有一個病因。</p><p>每則案例另列「案件線索｜Red Flags」，方便快速瀏覽。疾病警訊與非典型診斷發現分開呈現；不是正式計分，不代表每一項都具有診斷特異性。參考 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10346051/" target="_blank" rel="noopener noreferrer">TSOC 2023 Table 3</a> 與 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8060056/" target="_blank" rel="noopener noreferrer">ESC 2021 Table 5</a>。</p><p>五問為個人學習架構；未記載的就醫科別、初診或病程不自行補寫。初步收錄案例暫列追問，待全文核對。</p></aside>
 
 <div id="case-filters" hidden>
 <label for="case-search"><strong>搜尋案例</strong></label>
@@ -35,6 +35,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 <p class="case-pending">初步收錄 · 全文病例數據待核對</p>
 
 <div class="case-summary"><strong>初步摘要</strong><p>心房手術檢體意外發現 amyloid 沉積，進一步評估是否存在 ATTR-CM。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong><span class="case-clues-status">初步線索・待全文核對</span></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><p class="case-clues-unknown">現有摘要未提供足夠的典型 red flags，非代表沒有。</p></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>心房手術檢體發現 amyloid；須釐清蛋白分型及心室受累</li></ul></div></aside>
 
 <details class="case-details">
 <summary>查看初步收錄備註</summary>
@@ -69,6 +71,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><strong>初步摘要</strong><p>報告 ATTRwt-CM 合併 18F-FDG／13N-ammonia cardiac PET 陽性表現。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong><span class="case-clues-status">初步線索・待全文核對</span></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><p class="case-clues-unknown">現有摘要未提供足夠的典型 red flags，非代表沒有。</p></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>非典型 cardiac PET 陽性；非 ATTR 特異性證據</li></ul></div></aside>
+
 <details class="case-details">
 <summary>查看初步收錄備註</summary>
 
@@ -101,6 +105,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 <p class="case-pending">初步收錄 · 全文病例數據待核對</p>
 
 <div class="case-summary"><strong>初步摘要</strong><p>以胃腸道症狀起病的 hereditary ATTR，伴隨心肌病變及不確定的 99mTc-PYP 結果。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong><span class="case-clues-status">初步線索・待全文核對</span></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>腸胃道症狀（心臟外線索，需釐清原因）</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>PYP 結果不確定</li></ul></div></aside>
 
 <details class="case-details">
 <summary>查看初步收錄備註</summary>
@@ -135,6 +141,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><strong>初步摘要</strong><p>以自主神經病變為主要線索的 hereditary ATTR 心臟類澱粉沉積症延遲診斷案例。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong><span class="case-clues-status">初步線索・待全文核對</span></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>自主神經病變</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>延遲辨識的就醫歷程待核對</li></ul></div></aside>
+
 <details class="case-details">
 <summary>查看初步收錄備註</summary>
 
@@ -168,6 +176,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><strong>初步摘要</strong><p>以難治性 HFpEF 表現的 ATTRwt-CM 延遲辨識案例。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong><span class="case-clues-status">初步線索・待全文核對</span></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>難治性 HFpEF（須重新評估病因）</li></ul></div></aside>
+
 <details class="case-details">
 <summary>查看初步收錄備註</summary>
 
@@ -200,6 +210,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 <p class="case-pending">初步收錄 · 全文病例數據待核對</p>
 
 <div class="case-summary"><strong>初步摘要</strong><p>ATTR-CM 呈現 apical HCM phenotype、心尖動脈瘤與難治性心房心律不整。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong><span class="case-clues-status">初步線索・待全文核對</span></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>心室肥厚表型</li><li>難治性心房心律不整</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>心尖動脈瘤與心尖型肥厚的鑑別</li></ul></div></aside>
 
 <details class="case-details">
 <summary>查看初步收錄備註</summary>
@@ -235,6 +247,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 <div class="case-facts"><div><span>病例系列</span><strong>10 例</strong></div></div>
 
 <div class="case-summary"><strong>初步摘要</strong><p>收錄 10 位 Afro-Caribbean 病人的 ATTR-CM 案例系列，涉及疾病辨識與醫療可近性。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong><span class="case-clues-status">初步線索・待全文核對</span></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><p class="case-clues-unknown">現有摘要未提供足夠的典型 red flags，非代表沒有。</p></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>10 例病例系列；各人 red flags 尚待全文核對</li></ul></div></aside>
 
 <details class="case-details">
 <summary>查看初步收錄備註</summary>
@@ -274,6 +288,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><strong>病例摘要</strong><p>右位心與完全內臟反位患者出現進行性活動喘，原有心臟結構異常與高血壓不足以解釋病程。進一步透過 Echo、CMR 與 HDP 核醫影像評估，排除 AL 後診斷 ATTR-CM。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>高齡、進行性活動喘</li><li>CMR ECV 41%</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>既有結構異常與高血壓不足以解釋病程</li></ul></div></aside>
+
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
 
@@ -312,6 +328,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><strong>病例摘要</strong><p>76 歲男性原有 DCM，心室壁僅 8 mm、GLS 無 apical sparing。PYP Grade 2、H/CL ratio 未達門檻，最後經心肌切片確認 ATTRwt。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><p class="case-clues-unknown">現有摘要未提供足夠的典型 red flags，非代表沒有。</p></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>原有 DCM、壁厚僅 8 mm</li><li>GLS 無 apical sparing</li><li>PYP Grade 2 與 H/CL 結果不一致</li></ul></div></aside>
+
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
 
@@ -348,6 +366,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 <div class="case-facts"><div><span>患者</span><strong>70 歲男性</strong></div><div><span>CMR ECV</span><strong>48%</strong></div><div><span>確認</span><strong>EMB＋PYP</strong></div></div>
 
 <div class="case-summary"><strong>病例摘要</strong><p>70 歲男性急性心包膜炎治療後胸痛改善，但浸潤性心肌病變影像持續存在，進一步以 EMB 與 PYP 確認同時合併 ATTR-CM。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>GLS 下降、apical sparing</li><li>瀰漫性心內膜下 LGE</li><li>CMR ECV 48%</li><li>ECG 電壓與心肌質量不相稱</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>胸痛治療後改善，但浸潤性影像仍存在</li></ul></div></aside>
 
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
@@ -386,6 +406,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><strong>病例摘要</strong><p>同一病例同時發現 pathogenic TTR p.Ile88Leu 與 likely pathogenic MYH7 p.Gly733Arg 變異，呈現 hereditary ATTR-CM 與 sarcomeric HCM 並存。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><p class="case-clues-unknown">現有摘要未提供足夠的典型 red flags，非代表沒有。</p></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>TTR 與 MYH7 基因變異均被報告；需整合表型及其他證據</li><li>心臟影像與臨床 red flags 細項待全文核對</li></ul></div></aside>
+
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
 
@@ -422,6 +444,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 <div class="case-facts"><div><span>患者</span><strong>79 歲男性</strong></div><div><span>PYP</span><strong>Grade 3</strong></div><div><span>單株蛋白</span><strong>IgA-λ</strong></div></div>
 
 <div class="case-summary"><strong>病例摘要</strong><p>79 歲男性 PYP Grade 3 且有 IgA-λ 單株蛋白，原始案例診斷為 ATTRwt 與 AL 並存。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><p class="case-clues-unknown">現有摘要未提供足夠的典型 red flags，非代表沒有。</p></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>PYP Grade 3 合併 IgA-λ 單株蛋白</li><li>須釐清 AL 與 ATTR，不能僅憑 PYP 分型</li></ul></div></aside>
 
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
@@ -460,6 +484,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><strong>病例摘要</strong><p>Johns Hopkins 報告 7 例呈現流出道阻塞的 cardiac amyloidosis 病人，其中 4 例 AL、3 例 ATTRwt；LVOT gradient 為 44–140。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>病例系列討論的線索：CTS、腰椎狹窄、蛋白尿、神經病變</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>LVOT obstruction 可見於其他心肌病；並非 HCM 專屬</li><li>以上線索不代表 7 例皆具備</li></ul></div></aside>
+
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
 
@@ -496,6 +522,8 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 <div class="case-facts"><div><span>患者</span><strong>60 歲男性</strong></div><div><span>壁厚</span><strong>37 mm</strong></div><div><span>病例結果</span><strong>ATTRwt＋HCM</strong></div></div>
 
 <div class="case-summary"><strong>病例摘要</strong><p>60 歲男性心室壁厚達 37 mm，QRS 並非低電壓；案例報告 wtATTR 與 MYH6/MYH7 基因重複造成的 HCM 並存。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>極端心室肥厚（37 mm；需鑑別病因）</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>QRS 未呈低電壓不排除類澱粉沉積</li><li>表型不典型，應考慮 HCM 並存</li></ul></div></aside>
 
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
@@ -534,6 +562,8 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 <div class="case-summary"><strong>病例摘要</strong><p>85 歲女性有 CAD 與 PCI 病史，因心衰竭接受評估。冠狀動脈攝影未見顯著再狹窄，但出現向心性 LVH 與相對低電壓，最後以 AL 排除、PYP Grade 3、心肌切片及基因檢測確認 Val142Ile hATTR-CM；家族篩檢另發現無症狀帶因女兒。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>高齡、心衰竭</li><li>向心性 LVH</li><li>ECG 相對低電壓（電壓與壁厚不相稱）</li><li>假性心肌梗塞型態（pseudo-infarction pattern）</li><li>限制型充填、心房擴大</li><li>心房顫動</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>冠狀動脈攝影未見顯著支架內再狹窄</li></ul></div></aside>
+
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
 
@@ -570,6 +600,8 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 <div class="case-facts"><div><span>患者</span><strong>30 歲男性</strong></div><div><span>PYP-SPECT</span><strong>Grade 3</strong></div><div><span>切片</span><strong>未見 amyloid</strong></div></div>
 
 <div class="case-summary"><strong>病例摘要</strong><p>30 歲男性有高血壓與末期腎病，Echo 顯示壁厚 16 mm 與 apical sparing，PYP-SPECT Grade 3；但心肌切片未發現 amyloid。原文討論轉移性心肌鈣化可能造成偽陽性。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>左心室壁厚 16 mm</li><li>GLS 相對心尖保留</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>30 歲、末期腎病</li><li>PYP Grade 3 但 CMR native T1 正常</li><li>心肌切片未見 amyloid；作者討論鈣化造成偽陽性</li></ul></div></aside>
 
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
@@ -610,6 +642,8 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 <div class="case-summary"><strong>病例摘要</strong><p>58 歲男性出現快速進展的 HFrEF，反覆心衰竭及低血壓使 GDMT 耐受不佳，最終接受心臟移植；原生心臟組織與基因檢查支持 ATTRwt。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>反覆心衰竭、快速惡化</li><li>低血壓、GDMT 耐受不佳（非特異性）</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>58 歲、HFrEF 表型，不宜只因年齡或 EF 排除</li></ul></div></aside>
+
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
 
@@ -646,6 +680,8 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 <div class="case-facts"><div><span>患者</span><strong>83 歲男性</strong></div><div><span>PYP</span><strong>Grade 2</strong></div><div><span>CMR ECV</span><strong>42.2%</strong></div></div>
 
 <div class="case-summary"><strong>病例摘要</strong><p>83 歲台灣男性因漸進性活動喘接受評估，存在向心性 LVH、PYP Grade 2 與游離 κ 輕鏈升高。心肌切片及免疫染色顯示 TTR 與 κ 輕鏈沉積，作者診斷為 ATTRwt 與 AL 混合型心臟澱粉樣變，合併全身性 AL。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><ul class="case-clues-list"><li>高齡 HFpEF</li><li>向心性 LVH（16 mm）</li><li>GLS 下降、apical sparing</li><li>瀰漫性心內膜下 LGE、ECV 42.2%</li></ul></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>PYP Grade 2 合併游離 κ 輕鏈升高</li><li>需蛋白分型評估 AL 與 ATTR 並存</li></ul></div></aside>
 
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
@@ -689,6 +725,8 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 <div class="case-summary"><strong>病例摘要</strong><p>34 歲印度男性經組織學、免疫組織化學及 TTR 基因分析支持 ATTRwt 診斷。</p></div>
 
+<aside class="case-clues" aria-label="案件線索"><div class="case-clues-heading"><strong>案件線索｜Red Flags</strong></div><div class="case-clues-group"><span class="case-clues-label">疾病警訊／臨床線索</span><p class="case-clues-unknown">現有摘要未提供足夠的典型 red flags，非代表沒有。</p></div><div class="case-clues-other"><span class="case-clues-label">診斷矛盾／特殊發現（非典型 red flags）</span><ul class="case-clues-list"><li>34 歲，年齡非典型，不能據此排除</li><li>首發症狀、ECG、Echo 等 red flags 細項待核對</li></ul></div></aside>
+
 <details class="case-details">
 <summary>展開原收錄摘要與檢查資訊</summary>
 
@@ -720,6 +758,16 @@ ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本�
 
 
 <style>
+.case-clues { border: 1px solid var(--case-line); border-left: 4px solid #ad6742; background: var(--case-soft); border-radius: .5rem; padding: .8rem 1rem; margin: .9rem 0 1rem; }
+.case-clues-heading { display: flex; flex-wrap: wrap; gap: .35rem .65rem; align-items: center; margin: 0 0 .65rem; }
+.case-clues-heading strong { font-size: .98rem; color: var(--case-ink); }
+.case-clues-status { font-size: .76rem; color: var(--sl-color-gray-2); }
+.case-clues-label { display: block; font-size: .8rem; font-weight: 650; color: var(--sl-color-gray-2); }
+.case-clues-list { display: flex; gap: .38rem; flex-wrap: wrap; list-style: none; padding: 0; margin: .4rem 0 0; }
+.case-clues-list li { font-size: .87rem; line-height: 1.45; padding: .25rem .55rem; margin: 0; border-radius: .3rem; background: var(--sl-color-bg); border: 1px solid var(--case-line); color: var(--case-ink); max-width: 100%; overflow-wrap: anywhere; }
+.case-clues-other { margin-top: .65rem; padding-top: .65rem; border-top: 1px solid var(--case-line); }
+.case-clues-unknown { margin: .4rem 0 0; font-size: .86rem; color: var(--sl-color-gray-2); }
+
 .detective-intro { border-left: 4px solid var(--sl-color-accent); background: var(--sl-color-accent-low); padding: 1rem 1.2rem; margin: 1.2rem 0; border-radius: .35rem; }
 .detective-intro p { margin: .45rem 0 0; font-size: .92rem; line-height: 1.6; }
 .detective-discussion { background: var(--case-soft); }

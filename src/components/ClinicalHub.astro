@@ -37,6 +37,7 @@ const extra = [
     <a href={link('research/')}>研究與文獻</a>
   </nav>
   <h1 class="hub-title">ATTR-CM 臨床資源庫</h1>
+  <p class="hub-disclosure">個人學習筆記，作者任職於藥廠，非診療建議。</p>
   <form class="hub-search" role="search" aria-label="臨床資源搜尋">
     <div class="hub-input">
       <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
@@ -75,7 +76,7 @@ const extra = [
   </section>
   <footer class="hub-footer">
     <strong>編輯原則</strong>
-    <p>本站為 source-first clinical reference，依臨床問題整理，非依產品或品牌分類。區分研究類型、原始文獻與摘要；臨床決策請參照原始文獻及最新指引。</p>
+    <p>本站為以原始文獻為主的個人學習筆記，依臨床問題整理，非依產品或品牌分類。區分研究類型、原始文獻與摘要；臨床決策請參照原始文獻及最新指引。</p>
   </footer>
 </div>
 <script>
@@ -161,7 +162,8 @@ const extra = [
   .hub-nav { display: flex; justify-content: flex-end; gap: 1.4rem; flex-wrap: wrap; padding: 0 0 .8rem; border-bottom: 1px solid var(--hub-line); }
   .hub-nav a { font-size: .88rem; font-weight: 650; color: var(--hub-ink); text-decoration: none; }
   .hub-nav a[aria-current] { color: var(--hub-accent); border-bottom: 2px solid var(--hub-accent); }
-  .hub-title { font-size: clamp(2rem, 4vw, 3.5rem); letter-spacing: -.035em; line-height: 1.2; color: var(--hub-ink); margin: 2rem 0 1.55rem; font-weight: 750; }
+  .hub-title { font-size: clamp(2rem, 4vw, 3.5rem); letter-spacing: -.035em; line-height: 1.2; color: var(--hub-ink); margin: 2rem 0 .65rem; font-weight: 750; }
+  .hub-disclosure { color: var(--hub-muted); font-size: .92rem; line-height: 1.6; margin: 0 0 1.35rem; }
   .hub-search { display: flex; gap: .85rem; align-items: stretch; margin: 0; }
   .hub-input { display: flex; align-items: center; gap: .75rem; border: 1px solid var(--hub-muted); border-radius: .45rem; padding: .65rem 1rem; flex: 1; min-width: 0; background: var(--hub-surface); }
   .hub-input:focus-within { outline: 2px solid var(--hub-accent); outline-offset: 2px; }

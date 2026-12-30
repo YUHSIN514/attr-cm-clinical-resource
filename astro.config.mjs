@@ -54,6 +54,10 @@ export default defineConfig({
             {
               label: '不明原因左心室增厚',
               link: '/clinical-topics/lv-wall-thickening/'
+            },
+            {
+              label: '病理切片與類澱粉分型',
+              link: '/clinical-topics/biopsy-pathology/'
             }
           ]
         },

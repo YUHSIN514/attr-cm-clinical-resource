@@ -101,6 +101,8 @@ Mayo ATTR-CM Score、T-Amylo Score 與 Kumamoto Criteria 的開發族群及目�
 
 台灣 2025 PYP 共識建議 3 小時平面影像加 SPECT 或 SPECT/CT；應以斷層影像確認心肌攝取並排除 blood pool 等干擾。確診 ATTR 後，安排 TTR 基因檢測以釐清遺傳型與野生型。以上診斷條件與台灣藥品健保給付資格是不同概念。[1, 4, 6]
 
+延伸閱讀：[病理切片與類澱粉分型：Congo red、IHC、電顯與質譜](/attr-cm-clinical-resource/clinical-topics/biopsy-pathology/)。
+
 ### 懷疑 Fabry 或 HCM
 
 Fabry：可依性別與臨床情境安排 α-Gal A 活性、lyso-Gb3 與 GLA 基因評估；女性可能有正常酵素活性，不能僅以正常酵素排除。HCM：依病史、家族史、TTE/CMR、必要的遺傳及其他針對性檢查釐清病因，並評估靜息及誘發的 LVOT gradient。[2–3]

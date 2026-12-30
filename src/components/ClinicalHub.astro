@@ -2,7 +2,7 @@
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const link = (path: string) => base + path;
 const cards = [
-  { title: '臨床專題', description: '不明原因左心室增厚、HCM、Fabry 與 ATTR-CM 鑑別。', path: 'clinical-topics/lv-wall-thickening/', icon: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M8 13h8 M8 17h8' },
+  { title: '臨床專題', description: '左心室增厚的鑑別診斷、病理切片與類澱粉分型。', path: 'clinical-topics/lv-wall-thickening/', icon: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M8 13h8 M8 17h8' },
   { title: '診斷與影像', description: 'Echo、CMR、PYP 核醫影像與判讀重點。', path: 'imaging/overview/', icon: 'M3 4h18v14H3z M8 22h8 M12 18v4 M5 13l4-4 4 3 5-5' },
   { title: '臨床案例', description: '依臨床表現查閱已發表病例與 case series。', path: 'clinical-cases/overview/', icon: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8 M22 21v-2a4 4 0 0 0-3-4 M16 3a4 4 0 0 1 0 8' },
   { title: '篩檢工具', description: '臨床預測工具、風險計分及 AI 輔助篩檢。', path: 'screening-referral/overview/', icon: 'M9 4H5v18h14V4h-4 M9 2h6v4H9z M8 12l2 2 4-4 M8 18l2 2 4-4' },
@@ -16,6 +16,7 @@ const recent = [
   ['2026 TSOC HCM 專家共識', 'guidelines/cardiomyopathies/'],
 ];
 const common = [
+  ['病理切片與類澱粉分型', 'clinical-topics/biopsy-pathology/'],
   ['ATTR-CM 計分工具', 'screening-referral/calculator/'],
   ['2025 台灣 PYP 判讀共識', 'guidelines/#2025'],
   ['AI 輔助篩檢', 'screening-referral/ai-screening/'],
@@ -47,7 +48,7 @@ const extra = [
   </form>
   <div class="hub-keywords">
     <span>建議搜尋：</span>
-    {['PYP', 'Fabry', 'HCM', 'CTS', 'AI ECG'].map(keyword => <button type="button" data-keyword={keyword}>{keyword}</button>)}
+    {['PYP', 'Fabry', 'HCM', 'CTS', 'AI ECG', 'IHC'].map(keyword => <button type="button" data-keyword={keyword}>{keyword}</button>)}
   </div>
   <section class="hub-results" hidden aria-label="搜尋結果">
     <div class="hub-results-head"><p class="hub-status" role="status" aria-live="polite"></p><button class="hub-clear" type="button">清除搜尋</button></div>

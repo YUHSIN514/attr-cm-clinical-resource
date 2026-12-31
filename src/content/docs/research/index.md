@@ -103,6 +103,27 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 ## 台灣／台大相關 ATTR-CM 研究
 
+依院所查找：[台灣 ATTR 文獻與病例](/attr-cm-clinical-resource/clinical-cases/taiwan/)。
+
+<article class="paper-card" id="changhua-a117s-2026">
+
+### 2026｜彰基 A117S（A97S）遺傳型 ATTR 多發性神經病變：20 位病例系列
+
+**期刊：** Liu CS, Lee CJ, Chen TC, Lai CH. *Journal of the Peripheral Nervous System*. 2026-12-25 線上發表（第 32 卷第 1 期 e70201）。  
+*Clinical Features of Hereditary Transthyretin Amyloidosis With Polyneuropathy Carrying the A117S Variant: A Single-Center Case Series*
+
+- 彰化基督教醫院 2013–2025 年回溯研究，20 位基因確診 A117S（傳統 A97S，c.349G>T）ATTRv 病人，男性 14 位、女性 6 位。
+- 平均發病年齡 61.1 ± 6.4 歲；平均診斷延遲 2.65 ± 2.62 年（範圍 0–12 年）。
+- 肌力下降 17/20；神經傳導檢查有感覺運動多發性神經病變 18/19。
+- 心肌病變 18/20（90%）；接受 PYP 檢查者 15/17（88.2%）呈 Grade 3。
+
+**研究限制：** 單中心小樣本回溯病例系列，以 ATTRv 多發性神經病變族群為主，不能外推為所有基因帶因者或一般 ATTR-CM 群體的盛行率。
+
+- [期刊原始論文](https://doi.org/10.1111/jns.70201)
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/43242166/)
+
+</article>
+
 <article class="paper-card">
 
 ### 2025｜Thallium-201 心肌灌注

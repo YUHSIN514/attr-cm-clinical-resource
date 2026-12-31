@@ -449,6 +449,47 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 </section>
 
+<section class="case-entry" id="a81v-taiwan" data-case-tags="ATTRv|特殊臨床表現|PYP|心肌切片|基因判讀|台灣病例|診斷歷程">
+
+## 台灣｜A81V 遺傳型 ATTR-CM：高齡、以心臟受累為主
+
+<p class="case-journal">2021｜Acta Cardiologica Sinica；37(5):549–553｜台大醫院團隊</p>
+
+<div class="case-summary"><p>78 歲台灣男性，因一年來呼吸困難逐漸加重就醫，過去無已知心臟或腎臟疾病，亦無肢體麻木、無力或心臟及神經疾病家族史。檢查發現低血壓、頸靜脈怒張及雙下肢凹陷性水腫；NT-proBNP 2,147 pg/mL。Echo 顯示向心性左心室肥厚（中隔 17 mm、後壁 15 mm）、雙心房擴大、LVEF 35%、第 IV 級舒張功能異常及 apical sparing。右心衰竭表現與不明原因肥厚使醫師懷疑限制型心肌病變及心臟類澱粉沉積症。</p>
+<p>PYP 為 Grade 2、H/CL ratio 1.6517，SPECT/CT 確認心肌攝取；血清及尿液免疫固定電泳未發現單株蛋白，游離輕鏈 κ/λ 比值正常。CMR 顯示雙心室心內膜下 LGE、native T1 1,154 ms、ECV 64%。右心室心肌切片剛果紅染色呈蘋果綠雙折射，TTR 免疫組織化學染色陽性；TTR 基因定序檢出 A81V（p.Ala101Val）變異，確診遺傳型 ATTR-CM。神經學評估未發現多發性神經病變或自主神經功能異常。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡、低血壓、右心衰竭；不明原因向心性 LVH；下壁 QS 波、poor R-wave progression；雙心房擴大、第 IV 級舒張功能異常、apical sparing；中量心包積液；CMR 瀰漫性心內膜下 LGE、ECV 64%</p><p class="case-clues-other"><strong>其他線索</strong> 78 歲且無明顯神經學症狀，仍為遺傳型 ATTR-CM，不應只依年齡或神經症狀區分 ATTRv 與 ATTRwt。</p></aside>
+
+<p class="case-reflection"><strong>診斷回顧</strong> 即使表型以晚發心臟疾病為主，TTR 基因檢測仍有助於辨識遺傳型；本例也示範以剛果紅及 IHC 釐清沉積與蛋白分型。單一病例不代表所有 A81V 帶因者都只有心臟受累。</p>
+
+<div class="case-actions"><a class="case-primary-source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8414064/" target="_blank" rel="noopener noreferrer">原始文獻全文 ↗</a></div>
+
+<details class="case-details">
+<summary>完整病例與檢查</summary>
+
+<div class="case-meta-tags">ATTRv · 台灣病例 · PYP · 心肌切片 · 基因判讀 · 診斷歷程</div>
+
+<div class="case-facts"><div><span>患者</span><strong>78 歲男性</strong></div><div><span>LVEF</span><strong>35%</strong></div><div><span>PYP</span><strong>Grade 2</strong></div><div><span>CMR ECV</span><strong>64%</strong></div><div><span>TTR</span><strong>A81V</strong></div></div>
+
+**作者：** HsinYu Tseng、蔡承烜（Cheng-Hsuan Tsai）、楊欽文（Chien-Boon Jong）、謝松蒼（Sung-Tsang Hsieh）、孫家棟（Chia-Tung Shun）、林彥宏（Yen-Hung Lin）  
+**文獻：** Transthyretin Amyloid Cardiomyopathy Associated with Ala81Val Transthyretin Mutation: A Case Report. *Acta Cardiol Sin.* 2021;37(5):549–553.  
+**DOI：** 10.6515/ACS.202109_37(5).20210422A
+
+- **臨床背景：** 30 年吸菸史。心臟及神經疾病家族史無特殊；胸部 X 光顯示心臟擴大及雙側胸水。
+- **ECG：** 正常竇性心律、左軸偏移、下壁導程 QS 波及 R 波振幅進展不佳。
+- **Echo：** 中隔 17 mm、後壁 15 mm、左心房 49 mm、LVEF 35%、原文記載 GLS 11.3%（幅度），呈 apical sparing；中量心包積液。
+- **AL 排除與核醫：** 血清及尿液 IFE 未見單株蛋白，κ/λ 比值正常；PYP Grade 2（非 Grade 3），H/CL ratio 1.6517，SPECT/CT 確認攝取位於心肌。
+- **CMR：** native T1 1,154 ms、ECV 64%；雙心室心內膜下 LGE。
+- **病理：** 右心室心肌切片剛果紅染色及偏光顯微鏡觀察呈蘋果綠雙折射，兩種 TTR 特異性抗體的 IHC 染色均支持 TTR 沉積（原文 Figure 2；不是電子顯微鏡）。
+- **基因：** A81V（Ala81Val，成熟蛋白編號）；現行含訊號胜肽的 HGVS 命名為 NM_000371.4(TTR):c.302C&gt;T（p.Ala101Val）。[ClinVar 變異資料](https://www.ncbi.nlm.nih.gov/clinvar/RCV002438524/)。神經學評估未見多發性神經病變或自主神經功能異常。
+- **治療與追蹤：** 原病例未詳細交代個案用藥及後續治療結果，因此不推定接受利尿劑或其他特定療法。原文的切片確診流程也不代表所有符合非侵入性診斷條件的患者皆須切片。
+
+<div class="case-alt-sources" aria-label="其他文獻連結"><a href="https://pubmed.ncbi.nlm.nih.gov/34584389/" target="_blank" rel="noopener noreferrer">PubMed ↗</a><a href="https://doi.org/10.6515/ACS.202109_37(5).20210422A" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+
+</details>
+
+</section>
+
 <section class="case-entry" data-case-tags="ATTRwt|特殊臨床表現|年輕個案|基因判讀">
 
 ## 極年輕 ATTRwt

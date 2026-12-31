@@ -7,6 +7,8 @@ description: HCM、Fabry、遺傳性心肌病變與 ATTR-CM 鑑別相關的指�
 
 ## 台灣本土共識
 
+<article class="paper-card">
+
 ### 2026 TSOC｜HCM 專家共識
 
 涵蓋 HCM 表型的診斷流程與鑑別，包含 cardiac amyloidosis、Fabry disease 等。  
@@ -14,6 +16,10 @@ description: HCM、Fabry、遺傳性心肌病變與 ATTR-CM 鑑別相關的指�
 
 - [原始全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13202352/)
 - [站內 2026 年度摘要](/attr-cm-clinical-resource/guidelines/#2026)
+
+</article>
+
+<article class="paper-card">
 
 ### 2024 TSOC｜Fabry disease 專家共識更新
 
@@ -23,10 +29,26 @@ description: HCM、Fabry、遺傳性心肌病變與 ATTR-CM 鑑別相關的指�
 - [原始全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11413953/)
 - [站內 2024 年度摘要](/attr-cm-clinical-resource/guidelines/#2024)
 
+</article>
+
 ## 國際影像與心肌病變指引
 
-- **2026 ASE｜成人遺傳性心肌病變多模態影像指引**：[官方全文](https://www.asecho.org/guideline/multimodality-cardiovascular-imaging-of-adult-patients-with-genetic-cardiomyopathies/)。ATTR 章節以遺傳型 ATTRv 為主。
-- **2023 ESC｜心肌病變指引**：[官方頁面](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cardiomyopathy/)。
+<article class="paper-card">
+
+### 2026 ASE｜成人遺傳性心肌病變多模態影像指引
+
+[官方全文](https://www.asecho.org/guideline/multimodality-cardiovascular-imaging-of-adult-patients-with-genetic-cardiomyopathies/)。ATTR 章節以遺傳型 ATTRv 為主。
+
+</article>
+
+<article class="paper-card">
+
+### 2023 ESC｜心肌病變指引
+
+[官方頁面](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cardiomyopathy/)。
+
+</article>
+
 
 ## 臨床應用
 

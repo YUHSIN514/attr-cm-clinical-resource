@@ -49,3 +49,65 @@
   margin-right: 0.3rem;
   font-size: 0.8rem;
 }
+
+/* Article feeds: quiet, paper-like cards, one publication per reading block. */
+:root {
+  --paper-card-bg: #fffefa;
+  --paper-card-border: #d9dcd3;
+  --paper-card-title: #253c38;
+  --paper-card-link: #376b60;
+  --paper-card-divider: #e9eae4;
+}
+:root[data-theme="dark"] {
+  --paper-card-bg: #192423;
+  --paper-card-border: #3d4a45;
+  --paper-card-title: #e0eee9;
+  --paper-card-link: #91c8b8;
+  --paper-card-divider: #35433d;
+}
+.sl-markdown-content .paper-card,
+.sl-markdown-content #case-results .case-entry {
+  background: var(--paper-card-bg);
+  border: 1px solid var(--paper-card-border);
+  border-radius: .65rem;
+  padding: clamp(1rem, 2.6vw, 1.65rem);
+  margin: 1.1rem 0 1.35rem;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+.sl-markdown-content .paper-card > h2,
+.sl-markdown-content .paper-card > h3,
+.sl-markdown-content #case-results .case-entry h2 {
+  color: var(--paper-card-title);
+  font-size: clamp(1.13rem, 2vw, 1.38rem);
+  line-height: 1.45;
+  margin-top: 0 !important;
+  letter-spacing: -.01em;
+}
+.sl-markdown-content .paper-card > :first-child,
+.sl-markdown-content #case-results .case-entry > :first-child { margin-top: 0; }
+.sl-markdown-content .paper-card > :last-child,
+.sl-markdown-content #case-results .case-entry > :last-child { margin-bottom: 0; }
+.sl-markdown-content .paper-card p, .sl-markdown-content .paper-card li {
+  line-height: 1.75;
+  font-size: .96rem;
+}
+.sl-markdown-content .paper-card a, .sl-markdown-content #case-results .case-primary-source {
+  color: var(--paper-card-link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+.sl-markdown-content .paper-card ul, .sl-markdown-content .paper-card ol {
+  padding-inline-start: 1.3rem;
+}
+.sl-markdown-content .paper-card h3 + p, .sl-markdown-content .paper-card h2 + p { margin-top: .75rem; }
+.sl-markdown-content .paper-card blockquote { border-color: var(--paper-card-border); }
+.sl-markdown-content #case-results .case-entry[hidden] { display: none !important; }
+.sl-markdown-content .paper-overview { border-bottom: 1px solid var(--paper-card-divider); padding-bottom: .75rem; }
+.sl-markdown-content .paper-overview summary { cursor: pointer; color: var(--paper-card-link); font-size: .95rem; }
+@media (max-width: 480px) {
+  .sl-markdown-content .paper-card, .sl-markdown-content #case-results .case-entry {
+    padding: 1rem; margin: .85rem 0 1rem;
+  }
+}

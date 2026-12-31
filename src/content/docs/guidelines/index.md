@@ -1,5 +1,8 @@
 ---
 title: 指引與共識
+tableOfContents:
+  minHeadingLevel: 2
+  maxHeadingLevel: 2
 description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文件，依發布時間由新到舊排列。
 ---
 
@@ -15,6 +18,9 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 ## 台灣本土共識文件
 
+<details class="paper-overview">
+<summary>查看 4 份台灣本土共識的導覽</summary>
+
 以下收錄四份與 ATTR-CM／cardiac amyloidosis 臨床辨識或診療相關的台灣本土共識文件，包括 HCM 與 Fabry 鑑別診斷相關共識；完整說明見下方對應年份區塊。
 
 - **2026｜HCM 專家共識（ATTR-CM 鑑別診斷相關）** 由中華民國心臟學會（TSOC）制定，將 cardiac amyloidosis（ATTR/AL）列為重要 HCM phenocopy，並在 HCM 診斷流程中建議排除相關擬似疾病（整體診斷流程為 Class I）；此文件並非 ATTR-CM 專屬指引。
@@ -24,7 +30,11 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 <a href="https://www.tsoc.org.tw/" target="_blank" rel="noopener noreferrer">中華民國心臟學會（TSOC）↗</a> ｜ <a href="https://www.snm.org.tw/" target="_blank" rel="noopener noreferrer">中華民國核醫學學會（SNMROC）↗</a>
 
+</details>
+
 ## 2026
+
+<article class="paper-card">
 
 ### ASE｜2026 成人遺傳性心肌病變多模態心血管影像指引
 
@@ -49,6 +59,10 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 - <a href="https://www.asecho.org/wp-content/uploads/2026/12/Multimodality-Cardiovascular-Imaging-of-Adult-Patients-with-Genetic-Cardiomyopathies.pdf" target="_blank" rel="noopener noreferrer">ASE｜指引全文（PDF） ↗</a>
 - <a href="https://pubmed.ncbi.nlm.nih.gov/43132478/" target="_blank" rel="noopener noreferrer">PubMed ↗</a> ｜ [期刊 DOI](https://doi.org/10.1016/j.echo.2026.09.003)
 
+</article>
+
+<article class="paper-card">
+
 ### 台灣｜2026 TSOC Expert Consensus Recommendations on Hypertrophic Cardiomyopathy
 
 **正式名稱：** 2026 Expert Consensus Recommendations on Hypertrophic Cardiomyopathy: A Report of the Task Force of the Taiwan Society of Cardiology  
@@ -66,6 +80,10 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 - [原始期刊 DOI](https://doi.org/10.6515/ACS.202605_42(3).20260410A)
 
+</article>
+
+<article class="paper-card">
+
 ### ESC Guidelines for the Management of Heart Failure
 
 **發布機構：** European Society of Cardiology（ESC）  
@@ -74,6 +92,10 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 目前最新的 ESC heart failure guideline，可用來理解 ATTR-CM 在整體 heart failure 評估與 specific conditions 中的位置，並作為從 heart failure phenotype 進入 cardiac amyloidosis 評估的最新 ESC 指引背景。
 
 - <a href="https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/heart-failure/" target="_blank" rel="noopener noreferrer">ESC 官方 guideline 頁面 ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### ACC｜2026 HFpEF Expert Consensus Decision Pathway
 
@@ -88,7 +110,11 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 - <a href="https://www.jacc.org/doi/10.1016/j.jacc.2026.06.018" target="_blank" rel="noopener noreferrer">JACC 原始文件 ↗</a>
 - <a href="https://pubmed.ncbi.nlm.nih.gov/42494134/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 
+</article>
+
 ## 2025
+
+<article class="paper-card">
 
 ### ACC Concise Clinical Guidance｜ATTR-CM Evaluation and Management
 
@@ -109,6 +135,10 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 - <a href="https://www.acc.org/guidelines/guidelines/2025/10/31/12/53/transthyretin-cardiac-amyloidosis-concise-clinical-guidance" target="_blank" rel="noopener noreferrer">ACC 官方文件 ↗</a>
 - <a href="https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Tools-and-Practice-Support/Clinical-Solutions/2026/B26031-ATTR-CCG-Key-Takeaways.pdf" target="_blank" rel="noopener noreferrer">ACC Key Takeaways（PDF） ↗</a>
 
+</article>
+
+<article class="paper-card">
+
 ### HFA/ESC Clinical Consensus Statement｜Non-amyloid-specific treatment for ATTR-CM
 
 **發布機構：** Heart Failure Association of the European Society of Cardiology（HFA/ESC）  
@@ -119,6 +149,10 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 與 disease-modifying therapy 的 trial evidence 屬不同層次，適合回答「確診 ATTR-CM 後，日常 heart failure management 如何處理」這類臨床問題。
 
 - <a href="https://esc365.escardio.org/journal/89649" target="_blank" rel="noopener noreferrer">ESC 365｜Clinical Consensus Statement ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### 台灣｜2025 Update Consensus of 99mTc-Pyrophosphate Scintigraphy in ATTR-CM
 
@@ -135,7 +169,11 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 - <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701493/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a>
 - <a href="https://pubmed.ncbi.nlm.nih.gov/39776923/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 
+</article>
+
 ## 2024
+
+<article class="paper-card">
 
 ### 台灣｜2024 Update of the TSOC Expert Consensus of Fabry Disease
 
@@ -152,7 +190,11 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 - <a href="https://pubmed.ncbi.nlm.nih.gov/39308653/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - [本站｜不明原因左心室增厚的鑑別診斷](/attr-cm-clinical-resource/clinical-topics/lv-wall-thickening/)
 
+</article>
+
 ## 2023
+
+<article class="paper-card">
 
 ### ESC Guidelines for the Management of Cardiomyopathies
 
@@ -164,6 +206,10 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 特別適合與 HCM × ATTR-CM diagnostic overlap、LV wall thickening、影像鑑別診斷等主題交叉閱讀。
 
 - <a href="https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cardiomyopathy/" target="_blank" rel="noopener noreferrer">ESC 官方 guideline 頁面 ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### 台灣｜Expert Consensus on the Diagnosis and Treatment of Cardiac Amyloidosis
 
@@ -179,6 +225,10 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 
 - <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10346051/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a>
 - <a href="https://pubmed.ncbi.nlm.nih.gov/37456934/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### ACC Expert Consensus Decision Pathway｜Cardiac Amyloidosis
 
@@ -202,7 +252,11 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 - <a href="https://www.acc.org/guidelines/guidelines/2023/01/23/14/11/cardiac-amyloidosis-ecdp" target="_blank" rel="noopener noreferrer">ACC 官方文件 ↗</a>
 - <a href="https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/01/19/14/49/2023-acc-consensus-on-cardiac-amyloidosis" target="_blank" rel="noopener noreferrer">ACC Key Points ↗</a>
 
+</article>
+
 ## 2021
+
+<article class="paper-card">
 
 ### ESC Position Statement｜Diagnosis and Treatment of Cardiac Amyloidosis
 
@@ -214,6 +268,8 @@ description: 與 ATTR-CM／cardiac amyloidosis 相關的重要國際與台灣文
 雖然發布於 2021 年，仍是理解 cardiac amyloidosis 診斷架構的重要基礎文件；涉及較新的 heart failure classification 或 treatment evidence 時，應與較新的文件一併閱讀。
 
 - <a href="https://academic.oup.com/eurheartj/article/42/16/1554/6212698" target="_blank" rel="noopener noreferrer">European Heart Journal｜ESC Position Statement ↗</a>
+
+</article>
 
 ## 後續規劃：依臨床問題交叉整理
 

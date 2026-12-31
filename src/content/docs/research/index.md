@@ -1,11 +1,16 @@
 ---
 title: 研究與文獻
+tableOfContents:
+  minHeadingLevel: 2
+  maxHeadingLevel: 2
 description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩檢研究，以及 conference evidence 的索引。
 ---
 
 本區收錄以 **研究族群、方法與研究問題** 為核心的 ATTR-CM evidence，避免與「臨床案例」重複。每篇附重點摘要。
 
 ## Randomized Clinical Trials
+
+<article class="paper-card">
 
 ### 2018｜ATTR-ACT
 
@@ -22,6 +27,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 - <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa1805689" target="_blank" rel="noopener noreferrer">NEJM 原始論文 ↗</a>
 - <a href="https://pubmed.ncbi.nlm.nih.gov/30145929/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### 2024｜ATTRibute-CM：acoramidis
 
@@ -42,6 +51,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 - <a href="https://pubmed.ncbi.nlm.nih.gov/38197816/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://www.fda.gov/drugs/drug-approvals-and-databases/drug-trials-snapshot-attruby" target="_blank" rel="noopener noreferrer">FDA 核准與試驗摘要 ↗</a>
 - <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/beyonttra" target="_blank" rel="noopener noreferrer">EMA：Beyonttra ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### 2024 線上發表／2025 刊出｜HELIOS-B：vutrisiran
 
@@ -64,6 +77,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 - <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215515s006lbl.pdf" target="_blank" rel="noopener noreferrer">FDA 處方資訊與試驗摘要 ↗</a>
 - <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/amvuttra" target="_blank" rel="noopener noreferrer">EMA：Amvuttra ↗</a>
 
+</article>
+
+<article class="paper-card">
+
 ### 2026｜CARDIO-TTRansform：eplontersen（未達主要終點）
 
 **發表：** ESC Congress 2026 Hot Line，2026-08-28  
@@ -79,10 +96,14 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 - <a href="https://www.escardio.org/news/press/press-releases/eplontersen-trial-did-not-meet-its-primary-endpoint-in-transthyretin-mediated-amyloid-cardiomyopathy/" target="_blank" rel="noopener noreferrer">ESC 官方大會結果（2026-08-28）↗</a>
 
+</article>
+
 > **閱讀提醒：** ATTR-ACT、ATTRibute-CM、HELIOS-B 與 CARDIO-TTRansform 的族群、背景治療、終點及追蹤時間不同，不能直接以各試驗數字判定藥物優劣。國外核准不等於台灣核准或健保給付；本頁國外核准資訊核對日期為 2026-09-12。
 
 
 ## 台灣／台大相關 ATTR-CM 研究
+
+<article class="paper-card">
 
 ### 2025｜Thallium-201 心肌灌注
 
@@ -99,6 +120,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 - <a href="https://pubmed.ncbi.nlm.nih.gov/40990303/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://doi.org/10.1177/10815589251384949" target="_blank" rel="noopener noreferrer">DOI 10.1177/10815589251384949 ↗</a>
 
+</article>
+
+<article class="paper-card">
+
 ### 2025｜PYP SPECT/CT 監測 RNA interference 治療
 
 **期刊：** *Journal of the Formosan Medical Association*. 2025;124(4):333–339  
@@ -113,6 +138,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 - <a href="https://pubmed.ncbi.nlm.nih.gov/39389803/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://doi.org/10.1016/j.jfma.2024.10.005" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.jfma.2024.10.005 ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### 2025｜Tafamidis 對臨床與功能參數的影響（統合分析）
 
@@ -129,6 +158,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 - <a href="https://pubmed.ncbi.nlm.nih.gov/40021267/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://doi.org/10.1016/j.jacadv.2024.101511" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.jacadv.2024.101511 ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### 2024｜A97S × Tafamidis × 縱向應變（12 個月）
 
@@ -147,6 +180,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 - <a href="https://pubmed.ncbi.nlm.nih.gov/38223905/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10785723/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a>
 
+</article>
+
+<article class="paper-card">
+
 ### 2023｜A97S × Tafamidis（6 個月追蹤）
 
 **期刊：** *Acta Cardiologica Sinica*. 2023;39(4):619–627  
@@ -160,6 +197,10 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 - <a href="https://pubmed.ncbi.nlm.nih.gov/37456942/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10346048/" target="_blank" rel="noopener noreferrer">PMC 全文 ↗</a>
+
+</article>
+
+<article class="paper-card">
 
 ### 2020｜A97S 的心臟表現與預後
 
@@ -177,9 +218,13 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 - <a href="https://pubmed.ncbi.nlm.nih.gov/31521469/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
 - <a href="https://www.sciencedirect.com/science/article/pii/S0929664619304899" target="_blank" rel="noopener noreferrer">ScienceDirect 全文 ↗</a>
 
+</article>
+
 > **註記（非原文內容）：** A97S 那一組四篇串起來看，主線是「ATTR-ACT 沒收 A97S，所以台灣自己補」——2020 建立表型與預後基線，2023 看 6 個月的 NT-proBNP，2024 看 12 個月的 GLS。另外 2020 那篇只有 14% 出現 relative apical sparing，代表在 A97S 病人身上不能用典型 strain pattern 來排除診斷。
 
 ## 瓣膜疾病／結構性心臟病
+
+<article class="paper-card">
 
 ### 2022｜奧地利雙中心：二尖瓣 TEER 病人的 CA 篩檢
 
@@ -190,3 +235,6 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 - [完整文獻摘要：篩檢方法、分組、結果與限制](../screening-referral/valvular-teer/)
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/36008266/)
 - [原始論文](https://www.jacc.org/doi/10.1016/j.jcin.2022.06.009)
+
+</article>
+

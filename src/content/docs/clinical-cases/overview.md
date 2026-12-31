@@ -696,7 +696,7 @@ html:has(#case-results) { --sl-content-width: 55rem; }
 #case-filter-help, #case-count { color: var(--sl-color-gray-2); font-size: .83rem; margin: .35rem 0 0; }
 .case-filter-more { margin: .35rem 0; }
 .case-filter-more summary { color: var(--sl-color-accent-high); font-size: .88rem; cursor: pointer; }
-.case-entry { --case-ink: #10263d; --case-soft: #f0f5f5; --case-accent: #167c7b; padding: 1.5rem 0; border-bottom: 1px solid var(--sl-color-gray-5); margin: 0; scroll-margin-top: 5rem; min-width: 0; }
+.case-entry { --case-ink: #243a38; --case-soft: #f0f4f0; --case-accent: #3e6d62; scroll-margin-top: 5rem; min-width: 0; }
 :root[data-theme="dark"] .case-entry { --case-ink: #e7f2f8; --case-soft: #192e3b; --case-accent: #68c9c6; }
 .case-entry h2 { color: var(--case-ink); font-size: clamp(1.16rem, 2.6vw, 1.4rem); line-height: 1.45; margin: 0 !important; }
 .case-journal { font-size: .8rem; color: var(--sl-color-gray-2); margin: .3rem 0 .75rem !important; line-height: 1.55; }
@@ -727,7 +727,7 @@ p.case-reflection { margin: .65rem 0 !important; font-size: .9rem; line-height: 
 .case-reading-note { margin: 1.5rem 0; color: var(--sl-color-gray-2); font-size: .86rem; }
 .case-reading-note summary { cursor: pointer; }
 .case-entry[hidden], #case-filters[hidden], #case-empty[hidden] { display: none !important; }
-@media(max-width:480px) { .case-entry { padding: 1.25rem 0; } .case-clues { padding: .65rem .75rem; } .case-search-row { gap: .2rem; } }
+@media(max-width:480px) { .case-clues { padding: .65rem .75rem; } .case-search-row { gap: .2rem; } }
 </style>
 
 <script is:inline>

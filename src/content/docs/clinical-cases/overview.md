@@ -4,7 +4,7 @@ tableOfContents: false
 description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與 case series。
 ---
 
-依臨床表現查閱公開發表的病例、關鍵線索與原始文獻。
+依臨床表現查閱公開發表的病例、關鍵線索與原始文獻。另可依院所查閱[台灣 ATTR 文獻與病例](/attr-cm-clinical-resource/clinical-cases/taiwan/)。
 
 <div id="case-filters" hidden>
 <div class="case-search-row"><label for="case-search" class="case-sr-only">搜尋案例</label>
@@ -288,11 +288,11 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 </section>
 
-<section class="case-entry" data-case-tags="ATTRv|鑑別診斷|女性|PYP|心肌切片|基因判讀|台灣病例|診斷歷程">
+<section class="case-entry" id="taiwan-val142ile-2024" data-case-tags="ATTRv|鑑別診斷|女性|PYP|心肌切片|基因判讀|台灣病例|診斷歷程">
 
 ## 既有 CAD 造成診斷錨定
 
-<p class="case-journal">2024｜Acta Cardiologica Sinica</p>
+<p class="case-journal">2024｜Acta Cardiologica Sinica｜亞東紀念醫院團隊</p>
 
 
 
@@ -327,11 +327,11 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 </section>
 
-<section class="case-entry" data-case-tags="影像判讀陷阱|特殊臨床表現|年輕個案|PYP|心肌切片">
+<section class="case-entry" id="taiwan-pyp-false-positive-2023" data-case-tags="影像判讀陷阱|特殊臨床表現|年輕個案|PYP|心肌切片|台灣病例|鑑別診斷">
 
 ## PYP Grade 3 偽陽性
 
-<p class="case-journal">2023｜European Heart Journal - Case Reports</p>
+<p class="case-journal">2023｜European Heart Journal - Case Reports｜北榮桃園分院／台北榮總團隊</p>
 
 
 
@@ -350,7 +350,7 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 <details class="case-details">
 <summary>完整病例與檢查</summary>
 
-<div class="case-meta-tags">影像判讀陷阱 · 特殊臨床表現 · 年輕個案 · PYP · 心肌切片</div>
+<div class="case-meta-tags">影像判讀陷阱 · 特殊臨床表現 · 年輕個案 · PYP · 心肌切片 · 台灣病例 · 鑑別診斷</div>
 
 <div class="case-facts"><div><span>患者</span><strong>30 歲男性</strong></div><div><span>PYP-SPECT</span><strong>Grade 3</strong></div><div><span>切片</span><strong>未見 amyloid</strong></div></div>
 
@@ -405,11 +405,11 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 </section>
 
-<section class="case-entry" data-case-tags="ATTRwt|AL|疾病並存|PYP|心肌切片|基因判讀|台灣病例">
+<section class="case-entry" id="taiwan-dual-amyloid-2022" data-case-tags="ATTRwt|AL|疾病並存|PYP|心肌切片|基因判讀|台灣病例">
 
 ## 台灣病例：ATTRwt 與 AL 心臟澱粉樣變並存
 
-<p class="case-journal">2022｜Acta Cardiologica Sinica；38(6):806–809</p>
+<p class="case-journal">2022｜Acta Cardiologica Sinica；38(6):806–809｜台大醫院團隊</p>
 
 
 
@@ -449,18 +449,80 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 </section>
 
+<section class="case-entry" id="taipei-vgh-attrwt-2022" data-case-tags="ATTRwt|疾病並存|鑑別診斷|PYP|心肌切片|基因判讀|台灣病例|心臟外表現|診斷歷程">
+
+## 台北榮總｜冠狀動脈支架置放後再度呼吸困難
+
+<p class="case-journal">2022｜Journal of the Chinese Medical Association；85(11):1101–1105</p>
+
+<div class="case-summary"><p>66 歲男性，有第二型糖尿病、高血壓及血脂異常，六年前起出現肢體麻木與下背痛，被診斷為糖尿病神經病變及脊椎狹窄；三年前接受減壓及腰椎融合手術後，症狀仍持續。此次因兩週來活動喘加劇到急診，NT-proBNP 5,074 pg/mL，冠狀動脈攝影發現 LAD 80% 狹窄，診斷急性冠心症合併心衰竭並置放支架，但兩個月內再次出現呼吸困難。</p>
+<p>回顧 ECG 發現肢體導程低電壓，Echo 則為向心性左心室肥厚、LVEF 約 50%、GLS −13.5% 且心尖保留。CMR 顯示心內膜下 LGE、ECV 47% ± 9%；單株蛋白篩檢陰性、PYP Grade 3，SPECT/CT 確認心肌攝取。TTR 基因檢測未發現致病性變異；因年齡相對較輕而進一步心肌切片，剛果紅、電顯及 TTR IHC 支持野生型 ATTR-CM。</p></div>
+
+<aside class="case-clues" aria-label="Red Flags"><strong class="case-clues-title">Red Flags</strong><p>雙側腕隧道症候群（作者討論記載）、脊椎狹窄；持續肢體麻木；ECG 低電壓與 LVH 不相稱；心尖保留、心包積液（作者討論記載）；CMR 心內膜下 LGE。</p></aside>
+
+<p class="case-reflection"><strong>診斷回顧</strong> 既有冠心病與糖尿病神經病變未必能解釋所有症狀。作者認為神經症狀可能與 ATTR 有關，但未證實其病因。此例的病理圖同時呈現剛果紅、EM 與 IHC。</p>
+
+<div class="case-actions"><a class="case-primary-source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12755368/" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
+
+<details class="case-details">
+<summary>完整病例與檢查</summary>
+
+**作者：** Su Shen Lim, Ling Kuo, Fu-Pang Chang, Chun-Chin Chang, Wen-Chung Yu  
+**文獻：** Prompt diagnosis of a wild-type transthyretin cardiac amyloidosis: Role of multimodality imaging. DOI [10.1097/JCMA.0000000000000817](https://doi.org/10.1097/JCMA.0000000000000817).
+
+- **心臟影像：** 原文內文 LVEF 約 50%、GLS −13.5%；CMR native T1 1,512 ± 193 ms、ECV 47% ± 9%（Figure 2）。
+- **核醫與血液檢查：** PYP Grade 3，1 小時影像；血清游離輕鏈比值 1.25，血清及尿液免疫電泳未見單株峰。
+- **病理（Figure 4）：** H&E 可見沉積，剛果紅偏光呈蘋果綠雙折射；EM 顯示直徑 8–12 nm 的纖維；κ、λ 免疫螢光陰性，TTR IHC 陽性。
+- **基因：** 未發現致病性 TTR 變異；確立 ATTRwt。
+
+[原始 PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC12755368/pdf/) · [病理檢查方法比較](/attr-cm-clinical-resource/clinical-topics/biopsy-pathology/)
+
+</details>
+
+</section>
+
+<section class="case-entry" id="taipei-vgh-valvular-attr-2023" data-case-tags="特殊臨床表現|鑑別診斷|PYP|台灣病例|診斷歷程">
+
+## 台北榮總｜孤立性 TTR 主動脈瓣類澱粉沉積
+
+<p class="case-journal">2023｜European Heart Journal；44(29):2789｜相關病理案例，非確診 ATTR-CM</p>
+
+<div class="case-summary"><p>56 歲男性，長期接受高血壓治療，有 A97S 家族性類澱粉多發性神經病變家族史，因活動時呼吸困難逐漸加劇一年就醫。ECG 為竇性心律及 LVH，Echo 顯示左心室擴張及嚴重主動脈瓣逆流。</p>
+<p>因家族史安排 PYP 與 CMR，核醫未見心臟攝取，CMR 無 LGE、只有輕度中隔增厚與 ECV 31%。接受主動脈瓣置換術後，切除的瓣膜剛果紅偏光呈蘋果綠雙折射，TTR IHC 染色陽性。作者診斷孤立性 TTR 瓣膜類澱粉沉積症。</p></div>
+
+<aside class="case-clues" aria-label="Red Flags"><strong class="case-clues-title">Red Flags</strong><p>A97S 家族史；活動喘逐漸加劇。</p></aside>
+
+<p class="case-reflection"><strong>診斷回顧</strong> PYP 及 CMR 未顯示 ATTR-CM 證據，但瓣膜組織有 TTR 沉積；不可視為 PYP 偽陰性的確診 ATTR-CM，也不可因家族史直接判定病人本人帶有 A97S。</p>
+
+<div class="case-actions"><a class="case-primary-source" href="https://doi.org/10.1093/eurheartj/ehad411" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
+
+<details class="case-details">
+<summary>完整病例與檢查</summary>
+
+**文獻：** Isolated transthyretin valvular amyloidosis. *Eur Heart J.* 2023;44(29):2789. 
+
+- **Echo：** 左心室擴張、嚴重主動脈瓣逆流。
+- **PYP：** 無心臟攝取。
+- **CMR：** native T1 1057 ± 64 ms（原文正常範圍）、ECV 31%，無 LGE。
+- **瓣膜病理：** 切除瓣膜有黏液樣變性與纖維化；Congo red 與 TTR IHC 陽性（Panel G、H）。
+- **分類：** 孤立性 TTR 瓣膜沉積，原文未證實心肌 ATTR 沉積，亦未交代病人本人基因檢測結果。
+
+</details>
+
+</section>
+
 <section class="case-entry" id="a81v-taiwan" data-case-tags="ATTRv|特殊臨床表現|PYP|心肌切片|基因判讀|台灣病例|診斷歷程">
 
 ## 台灣｜A81V 遺傳型 ATTR-CM：高齡、以心臟受累為主
 
 <p class="case-journal">2021｜Acta Cardiologica Sinica；37(5):549–553｜台大醫院團隊</p>
 
-<div class="case-summary"><p>78 歲台灣男性，因一年來呼吸困難逐漸加重就醫，過去無已知心臟或腎臟疾病，亦無肢體麻木、無力或心臟及神經疾病家族史。檢查發現低血壓、頸靜脈怒張及雙下肢凹陷性水腫；NT-proBNP 2,147 pg/mL。Echo 顯示向心性左心室肥厚（中隔 17 mm、後壁 15 mm）、雙心房擴大、LVEF 35%、第 IV 級舒張功能異常及 apical sparing。右心衰竭表現與不明原因肥厚使醫師懷疑限制型心肌病變及心臟類澱粉沉積症。</p>
+<div class="case-summary"><p>78 歲台灣男性，因一年來呼吸困難逐漸加重就醫，過去無已知心臟或腎臟疾病，亦無肢體麻木、無力或心臟及神經疾病家族史。檢查發現低血壓、頸靜脈怒張及雙下肢凹陷性水腫；NT-proBNP 2,147 pg/mL。Echo 顯示向心性左心室肥厚（中隔 17 mm、後壁 15 mm）、雙心房擴大、LVEF 35%、第 IV 級舒張功能異常（原文分級）及 apical sparing。右心衰竭表現與不明原因肥厚使醫師懷疑限制型心肌病變及心臟類澱粉沉積症。</p>
 <p>PYP 為 Grade 2、H/CL ratio 1.6517，SPECT/CT 確認心肌攝取；血清及尿液免疫固定電泳未發現單株蛋白，游離輕鏈 κ/λ 比值正常。CMR 顯示雙心室心內膜下 LGE、native T1 1,154 ms、ECV 64%。右心室心肌切片剛果紅染色呈蘋果綠雙折射，TTR 免疫組織化學染色陽性；TTR 基因定序檢出 A81V（p.Ala101Val）變異，確診遺傳型 ATTR-CM。神經學評估未發現多發性神經病變或自主神經功能異常。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡、低血壓、右心衰竭；不明原因向心性 LVH；下壁 QS 波、poor R-wave progression；雙心房擴大、第 IV 級舒張功能異常、apical sparing；中量心包積液；CMR 瀰漫性心內膜下 LGE、ECV 64%</p><p class="case-clues-other"><strong>其他線索</strong> 78 歲且無明顯神經學症狀，仍為遺傳型 ATTR-CM，不應只依年齡或神經症狀區分 ATTRv 與 ATTRwt。</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡、低血壓、右心衰竭；不明原因向心性 LVH；下壁 QS 波、poor R-wave progression；雙心房擴大、第 IV 級舒張功能異常（原文分級）、apical sparing；中量心包積液；CMR 瀰漫性心內膜下 LGE、ECV 64%</p></aside>
 
-<p class="case-reflection"><strong>診斷回顧</strong> 即使表型以晚發心臟疾病為主，TTR 基因檢測仍有助於辨識遺傳型；本例也示範以剛果紅及 IHC 釐清沉積與蛋白分型。單一病例不代表所有 A81V 帶因者都只有心臟受累。</p>
+<p class="case-reflection"><strong>診斷回顧</strong> 78 歲且無明顯神經病變仍為遺傳型，不能僅依年齡或神經症狀分型。即使表型以晚發心臟疾病為主，TTR 基因檢測仍有助於辨識遺傳型；本例也示範以剛果紅及 IHC 釐清沉積與蛋白分型。單一病例不代表所有 A81V 帶因者都只有心臟受累。</p>
 
 <div class="case-actions"><a class="case-primary-source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8414064/" target="_blank" rel="noopener noreferrer">原始文獻全文 ↗</a></div>
 

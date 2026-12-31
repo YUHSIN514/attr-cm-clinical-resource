@@ -72,7 +72,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><p>76 歲男性原有 DCM，心室壁僅 8 mm、GLS 無 apical sparing。PYP Grade 2、H/CL ratio 未達門檻，最後經心肌切片確認 ATTRwt。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">案件線索</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 原有 DCM、壁厚僅 8 mm；GLS 無 apical sparing；PYP Grade 2 與 H/CL 結果不一致</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 原有 DCM、壁厚僅 8 mm；GLS 無 apical sparing；PYP Grade 2 與 H/CL 結果不一致</p></aside>
 
 
 
@@ -144,7 +144,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><p>同一病例同時發現 pathogenic TTR p.Ile88Leu 與 likely pathogenic MYH7 p.Gly733Arg 變異，呈現 hereditary ATTR-CM 與 sarcomeric HCM 並存。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">案件線索</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> TTR 與 MYH7 基因變異均被報告；需整合表型及其他證據；心臟影像與臨床 red flags 細項待全文核對</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> TTR 與 MYH7 基因變異均被報告；需整合表型及其他證據；心臟影像與臨床 red flags 細項待全文核對</p></aside>
 
 
 
@@ -182,7 +182,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-summary"><p>79 歲男性 PYP Grade 3 且有 IgA-λ 單株蛋白，原始案例診斷為 ATTRwt 與 AL 並存。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">案件線索</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> PYP Grade 3 合併 IgA-λ 單株蛋白；須釐清 AL 與 ATTR，不能僅憑 PYP 分型</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> PYP Grade 3 合併 IgA-λ 單株蛋白；須釐清 AL 與 ATTR，不能僅憑 PYP 分型</p></aside>
 
 
 
@@ -449,7 +449,7 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 <div class="case-summary"><p>34 歲印度男性經組織學、免疫組織化學及 TTR 基因分析支持 ATTRwt 診斷。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">案件線索</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 34 歲，年齡非典型，不能據此排除；首發症狀、ECG、Echo 等 red flags 細項待核對</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 34 歲，年齡非典型，不能據此排除；首發症狀、ECG、Echo 等 red flags 細項待核對</p></aside>
 
 
 
@@ -481,7 +481,7 @@ ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本�
 <p class="case-journal">2026/10/21｜JACC: Case Reports <span class="case-pending">· 待核對全文</span></p>
 <div class="case-summary"><p>心房手術檢體意外發現 amyloid 沉積，進一步評估是否存在 ATTR-CM。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">案件線索</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 心房手術檢體發現 amyloid；須釐清蛋白分型及心室受累</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 心房手術檢體發現 amyloid；須釐清蛋白分型及心室受累</p></aside>
 
 
 
@@ -507,7 +507,7 @@ ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本�
 <p class="case-journal">2026/10/21｜JACC: Case Reports <span class="case-pending">· 待核對全文</span></p>
 <div class="case-summary"><p>報告 ATTRwt-CM 合併 18F-FDG／13N-ammonia cardiac PET 陽性表現。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">案件線索</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 非典型 cardiac PET 陽性；非 ATTR 特異性證據</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 非典型 cardiac PET 陽性；非 ATTR 特異性證據</p></aside>
 
 
 
@@ -637,7 +637,7 @@ ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本�
 <p class="case-journal">2026/09/23｜JACC: Case Reports <span class="case-pending">· 待核對全文</span></p>
 <div class="case-summary"><p>收錄 10 位 Afro-Caribbean 病人的 ATTR-CM 案例系列，涉及疾病辨識與醫療可近性。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">案件線索</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 10 例病例系列；各人 red flags 尚待全文核對</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 10 例病例系列；各人 red flags 尚待全文核對</p></aside>
 
 
 

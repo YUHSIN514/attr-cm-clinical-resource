@@ -76,6 +76,10 @@ EMB（endomyocardial biopsy，心內膜心肌切片）是取得心臟組織的�
 - [JACC 2024｜Histological Typing in Patients With Cardiac Amyloidosis](https://www.jacc.org/doi/10.1016/j.jacc.2024.01.010)：Figure 3 的 IHC、Figure 4 的分型疑難、Figure 6 的免疫電顯；可比較不同檢查的判讀方式。
 - [台灣病例｜ATTRwt 與 AL 心臟類澱粉沉積症並存](https://pmc.ncbi.nlm.nih.gov/articles/PMC9692213/)：Figure 2 呈現心肌切片、剛果紅及免疫染色。作者報告 83 歲男性 PYP Grade 2 並接受 EMB，最終判定有兩種沉積。此為單一病例，不能將所有 IHC 多重陽性解讀為雙重病因。
 
+- [台北榮總｜66 歲 ATTRwt-CM 病例](https://pmc.ncbi.nlm.nih.gov/articles/PMC12755368/pdf/)：Figure 4 A–D 依序呈現 H&E、剛果紅染色、一般電子顯微鏡所見纖維（8–12 nm）及 TTR IHC，可直接對照不同方法。
+- [台大｜A81V 遺傳型 ATTR-CM](https://pmc.ncbi.nlm.nih.gov/articles/PMC8414064/)：Figure 2A 為剛果紅偏光，B、C 為兩種 TTR 抗體 IHC，並未使用 EM。
+- [台北榮總｜孤立性 TTR 主動脈瓣沉積](https://doi.org/10.1093/eurheartj/ehad411)：Panel G、H 是切除瓣膜（非心肌）的剛果紅及 TTR IHC；不等於確診 ATTR-CM。
+
 ## 原始來源
 
 1. [TSOC 2023｜心臟類澱粉沉積症診斷與治療專家共識](https://pmc.ncbi.nlm.nih.gov/articles/PMC10346051/)

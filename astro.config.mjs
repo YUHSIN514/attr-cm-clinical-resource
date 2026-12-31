@@ -45,6 +45,10 @@ export default defineConfig({
             {
               label: '案例總覽',
               link: '/clinical-cases/overview/'
+            },
+            {
+              label: '台灣 ATTR 文獻與病例',
+              link: '/clinical-cases/taiwan/'
             }
           ]
         },

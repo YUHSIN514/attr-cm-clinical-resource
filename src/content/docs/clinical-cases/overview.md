@@ -25,16 +25,16 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 <div id="case-results">
 <section class="case-entry" data-case-tags="ATTRwt|疾病並存|鑑別診斷|特殊臨床表現|診斷歷程">
 
-## 右位心與完全內臟反位：既有心臟病造成的診斷錨定
+## 先天性右位心合併全內臟轉位：心衰竭惡化的診斷盲點
 
-<p class="case-journal">2026｜Journal of Nuclear Cardiology（Tanami S, Masri A, et al.）；另有 ACC 2026 會議摘要</p>
-
-
+<p class="case-journal">2026｜Journal of Nuclear Cardiology（Tanami S, Masri A）；另有 ACC 2026 會議摘要</p>
 
 
-<div class="case-summary"><p>右位心與完全內臟反位患者出現進行性活動喘，原有心臟結構異常與高血壓不足以解釋病程。進一步透過 Echo、CMR 與 HDP 核醫影像評估，排除 AL 後診斷 ATTR-CM。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡、進行性活動喘；CMR ECV 41%</p><p class="case-clues-other"><strong>其他線索</strong> 既有結構異常與高血壓不足以解釋病程</p></aside>
+
+<div class="case-summary"><p>84 歲男性，先天性右位心（dextrocardia）合併全內臟轉位（situs inversus totalis），活動時呼吸困難逐漸加重。起初將左心室肥厚與收縮功能異常歸因於先天性心臟結構異常及高血壓，但症狀持續。進一步透過 Echo、CMR 與 HDP 核醫影像評估，排除 AL 後診斷 ATTR-CM。</p></div>
+
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡、活動時呼吸困難逐漸加重；CMR ECV 41%</p><p class="case-clues-other"><strong>其他線索</strong> 既有結構異常與高血壓不足以解釋病程</p></aside>
 
 
 
@@ -49,8 +49,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 <div class="case-facts"><div><span>患者</span><strong>84 歲男性</strong></div><div><span>CMR ECV</span><strong>41%</strong></div><div><span>診斷</span><strong>ATTRwt-CM</strong></div></div>
 
-**個案：** 84M、situs inversus totalis／dextrocardia、進行性活動喘｜多模態影像支持 ATTRwt-CM  
-**期刊：** 2026｜Journal of Nuclear Cardiology（Tanami S, Masri A, et al.）；另有 ACC 2026 會議摘要  
+**個案：** 84 歲男性、右位心合併全內臟轉位、活動時呼吸困難逐漸加重｜多模態影像支持 ATTRwt-CM  
+**期刊：** 2026｜Journal of Nuclear Cardiology（Tanami S, Masri A）；另有 ACC 2026 會議摘要  
 **核心議題：** Anchoring bias、既有心臟病與 ATTR-CM 共存、CMR、99mTc-HDP scan
 
 先天性心臟結構異常與高血壓原本可解釋部分心室肥厚及功能異常，但無法逕自解釋新出現、持續惡化的心衰竭症狀。進一步以 Echo、CMR（報告 ECV 41%）及 99mTc-HDP 核醫影像評估，並排除 AL 後，診斷 ATTR-CM；報告記載後續開始 tafamidis。**教學重點：既有心臟診斷不排除第二種心肌病因，尤其高齡病人的臨床病程與原有解釋不相稱時。** 單一病例不能推論此族群的 ATTR-CM 盛行率或常規篩檢效益。

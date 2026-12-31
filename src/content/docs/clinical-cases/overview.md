@@ -32,7 +32,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 
 
-<div class="case-summary"><p>84 歲男性，先天性右位心（dextrocardia）合併全內臟轉位（situs inversus totalis），活動時呼吸困難逐漸加重。起初將左心室肥厚與收縮功能異常歸因於先天性心臟結構異常及高血壓，但症狀持續。進一步透過 Echo、CMR 與 HDP 核醫影像評估，排除 AL 後診斷 ATTR-CM。</p></div>
+<div class="case-summary"><p>84 歲男性，先天性右位心（dextrocardia）合併全內臟轉位（situs inversus totalis），活動時呼吸困難逐漸加重。Echo 發現左心室肥厚及收縮功能不良，起初認為與既有先天性心臟結構異常和高血壓有關。</p>
+<p>因症狀持續，進一步安排 CMR，發現明顯向心性肥厚、射出分率嚴重下降、心房及心室瀰漫性 LGE，以及 ECV 41%，提示浸潤性心肌病變。後續以 99mTc-HDP 核醫影像及單株蛋白評估釐清病因，診斷 ATTR-CM，並開始 tafamidis 治療。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡、活動時呼吸困難逐漸加重；CMR ECV 41%</p><p class="case-clues-other"><strong>其他線索</strong> 既有結構異常與高血壓不足以解釋病程</p></aside>
 
@@ -70,7 +71,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 
 
-<div class="case-summary"><p>76 歲男性原有 DCM，心室壁僅 8 mm、GLS 無 apical sparing。PYP Grade 2、H/CL ratio 未達門檻，最後經心肌切片確認 ATTRwt。</p></div>
+<div class="case-summary"><p>76 歲男性，10 年前因疑似酒精相關擴張型心肌病變（DCM）接受心衰竭治療，戒酒後病情多年穩定。之後因心房顫動合併心室速率偏慢植入心律調節器，LVEF 從 40% 降至 20%，整流後仍未改善，曾考慮心律不整、心室起搏或原有 DCM 惡化。</p>
+<p>Echo 顯示心室擴張、壁厚僅 8 mm、GLS −4% 且無心尖保留，但 CMR 出現瀰漫性心內膜下 LGE。PYP-SPECT 為 Grade 2，H/CL ratio 1.35、未達該報告採用的門檻。因影像結果不一致，進一步左心室切片，以剛果紅染色及質譜確認 ATTRwt 心肌沉積。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 原有 DCM、壁厚僅 8 mm；GLS 無 apical sparing；PYP Grade 2 與 H/CL 結果不一致</p></aside>
 
@@ -91,7 +93,7 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 **期刊：** 2026｜CASE (Cardiovascular Imaging Case Reports)  
 **核心議題：** 非典型表現、早期診斷、PYP 判讀、biopsy
 
-壁厚沒有增加、沒有 apical sparing、PYP 只到 grade 2 且 H/CL ratio 未達門檻，仍可能是 ATTR-CM。在已有 DCM 的病人身上，固定壁厚門檻與典型 strain pattern 都會失效，需要組織學診斷。
+壁厚沒有增加、沒有 apical sparing、PYP Grade 2 且 H/CL ratio 1.35，未達原報告採用的門檻，仍可能是 ATTR-CM。在已有 DCM 的病人身上，固定壁厚門檻與典型 strain pattern 都會失效，本例因多模態影像結果不一致而接受組織學確認。
 
 </details>
 
@@ -106,7 +108,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 
 
-<div class="case-summary"><p>70 歲男性急性心包膜炎治療後胸痛改善，但浸潤性心肌病變影像持續存在，進一步以 EMB 與 PYP 確認同時合併 ATTR-CM。</p></div>
+<div class="case-summary"><p>70 歲男性，病毒感染前驅症狀後出現急性胸痛、troponin-T 1,840 ng/L，冠狀動脈攝影未見阻塞性病變，初期朝心肌心包膜炎治療。抗發炎治療後胸痛消失，但心臟影像異常並未因此獲得合理解釋。</p>
+<p>GLS 下降且呈 apical sparing、瀰漫性心內膜下 LGE、ECV 48% 與正常心肌 T2 mapping，提示另有慢性浸潤性病變。後續心肌切片、單株蛋白篩檢及 PYP Grade 3 支持 ATTR-CM 與急性心包膜炎並存；TTR 基因檢測結果於文章撰寫時尚未公布。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>GLS 下降、apical sparing；瀰漫性心內膜下 LGE；CMR ECV 48%；ECG 電壓與心肌質量不相稱</p><p class="case-clues-other"><strong>其他線索</strong> 胸痛治療後改善，但浸潤性影像仍存在</p></aside>
 
@@ -142,9 +145,10 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 
 
-<div class="case-summary"><p>同一病例同時發現 pathogenic TTR p.Ile88Leu 與 likely pathogenic MYH7 p.Gly733Arg 變異，呈現 hereditary ATTR-CM 與 sarcomeric HCM 並存。</p></div>
+<div class="case-summary"><p>78 歲女性因活動時呼吸困難（NYHA II）接受評估，無高血壓、冠狀動脈疾病等病史。Echo 顯示不對稱中隔肥厚（15 mm）、LVEF 68%，且基底節段 strain 下降、相對心尖保留；ECG 卻未顯示左心室肥厚或低 QRS 電壓。</p>
+<p>CMR 發現基底段 native T1 明顯升高及環狀 LGE，骨顯像呈 Grade 3 心肌攝取。基因檢測同時發現致病性 TTR p.Ile88Leu 與可能致病的 MYH7 p.Gly733Arg；作者判定遺傳型 ATTR-CM 與肌小節型 HCM 並存，臨床表型以類澱粉沉積為主。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> TTR 與 MYH7 基因變異均被報告；需整合表型及其他證據；心臟影像與臨床 red flags 細項待全文核對</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">不對稱中隔肥厚（15 mm）；GLS 相對心尖保留；CMR native T1 升高。</p><p class="case-clues-other"><strong>其他線索</strong> TTR 與 MYH7 基因變異均被報告；需整合表型及其他證據</p></aside>
 
 
 
@@ -180,7 +184,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 
 
-<div class="case-summary"><p>79 歲男性 PYP Grade 3 且有 IgA-λ 單株蛋白，原始案例診斷為 ATTRwt 與 AL 並存。</p></div>
+<div class="case-summary"><p>79 歲男性因心衰竭接受評估，Echo 等檢查使醫師懷疑心臟類澱粉沉積症，PYP 為 Grade 3。但血液檢查同時發現 IgA-λ 單株蛋白，因此不能單憑核醫結果確診 ATTR，也不能僅由單株蛋白判定 AL。</p>
+<p>右心室心肌切片發現類澱粉沉積，免疫組織化學染色顯示 TTR 與 λ 輕鏈陽性。作者最終診斷 ATTRwt 與 AL 心臟類澱粉沉積症並存；此為個案，並非所有雙重免疫染色陽性均能證實雙重沉積。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> PYP Grade 3 合併 IgA-λ 單株蛋白；須釐清 AL 與 ATTR，不能僅憑 PYP 分型</p></aside>
 
@@ -216,7 +221,8 @@ description: 依臨床表現與 diagnostic phenotype 整理的已發表病例與
 
 
 
-<div class="case-summary"><p>Johns Hopkins 報告 7 例呈現流出道阻塞的 cardiac amyloidosis 病人，其中 4 例 AL、3 例 ATTRwt；LVOT gradient 為 44–140。</p></div>
+<div class="case-summary"><p>Johns Hopkins 於 2022–2024 年收集 7 位初期被診斷為阻塞型肥厚型心肌病變（HOCM）的患者，均有左心室流出道阻塞，壓差達 44–140 mmHg。由 HOCM 診斷至辨識心臟類澱粉沉積症，相隔 0–34 個月。</p>
+<p>進一步檢查後，4 例為 AL-CM、3 例為 ATTR-CM。文獻亦討論腕隧道症候群、腰椎狹窄、蛋白尿及神經病變等線索（非每例均具備）；6 位患者在重新評估後需減量或停止原先用於流出道阻塞的治療。此為小型病例系列。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>病例系列討論的線索：CTS、腰椎狹窄、蛋白尿、神經病變</p><p class="case-clues-other"><strong>其他線索</strong> LVOT obstruction 可見於其他心肌病；並非 HCM 專屬；以上線索不代表 7 例皆具備</p></aside>
 
@@ -254,13 +260,14 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 
 
-<div class="case-summary"><p>60 歲男性心室壁厚達 37 mm，QRS 並非低電壓；案例報告 wtATTR 與 MYH6/MYH7 基因重複造成的 HCM 並存。</p></div>
+<div class="case-summary"><p>60 歲男性，病程中曾出現心律不整及極端中隔肥厚（局部達 37 mm），最初朝 HCM 評估；後續又有雙側腕隧道症候群及周邊神經病變，使醫師開始懷疑類澱粉沉積症。TTR 定序未發現致病變異，HDP 骨顯像呈 Grade 2，心肌切片剛果紅及 TTR 免疫染色支持 ATTRwt。</p>
+<p>因發病較早且表型異常明顯，進一步多基因檢測發現涉及 MYH6/MYH7 的染色體片段重複。作者診斷 HCM 合併早發 ATTRwt，但該基因拷貝數變異按 ACMG 分類仍屬意義未明變異（VUS），不能視為已確立的致病變異。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>極端心室肥厚（37 mm；需鑑別病因）</p><p class="case-clues-other"><strong>其他線索</strong> QRS 未呈低電壓不排除類澱粉沉積；表型不典型，應考慮 HCM 並存</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>極端心室肥厚（37 mm）；雙側腕隧道症候群；周邊神經病變</p><p class="case-clues-other"><strong>其他線索</strong> QRS 未呈低電壓不排除類澱粉沉積；表型不典型，應考慮 HCM 並存</p></aside>
 
 
 
-<p class="case-reflection"><strong>診斷回顧</strong> 極端肥厚與不典型 ECG 表現值得評估其他病因；確認 ATTR 後仍可能有合併的 HCM。</p>
+<p class="case-reflection"><strong>診斷回顧</strong> 極端肥厚與不典型 ECG 表現值得評估其他病因；確認 ATTR 後仍可能有合併的 HCM；VUS 不等於致病變異。</p>
 
 <div class="case-actions"><a class="case-primary-source" href="https://doi.org/10.3389/fcvm.2025.1462523" target="_blank" rel="noopener noreferrer">原始文獻 ↗</a></div>
 
@@ -271,11 +278,11 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 <div class="case-facts"><div><span>患者</span><strong>60 歲男性</strong></div><div><span>壁厚</span><strong>37 mm</strong></div><div><span>病例結果</span><strong>ATTRwt＋HCM</strong></div></div>
 
-**個案：** 60M、壁厚 37 mm、QRS 不低電壓｜wtATTR＋MYH6/MYH7 重複並存  
+**個案：** 60M、壁厚 37 mm、QRS 不低電壓｜wtATTR＋涉及 MYH6/MYH7 的拷貝數變異（VUS）  
 **期刊：** 2025｜Frontiers in Cardiovascular Medicine  
 **核心議題：** HCM overlap、早期診斷、非典型表現、genetic/VUS 判讀、biopsy
 
-確診 wtATTR 之後不要停手。若表型與 ATTR 對不起來，例如壁厚太厚、發病太早、QRS 不低電壓，要想到可能合併第二個病因；本例為 MYH6/MYH7 基因重複造成的 HCM。
+確診 wtATTR 之後不要停手。若表型與 ATTR 對不起來，例如壁厚太厚、發病太早、QRS 不低電壓，要想到可能合併第二個病因；本例作者診斷 HCM 合併 ATTRwt，並報告涉及 MYH6/MYH7 的拷貝數變異；原文將該變異分類為 VUS，尚不能證明其為 HCM 的致病原因。
 
 </details>
 
@@ -290,7 +297,8 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 
 
-<div class="case-summary"><p>85 歲女性有 CAD 與 PCI 病史，因心衰竭接受評估。冠狀動脈攝影未見顯著再狹窄，但出現向心性 LVH 與相對低電壓，最後以 AL 排除、PYP Grade 3、心肌切片及基因檢測確認 Val142Ile hATTR-CM；家族篩檢另發現無症狀帶因女兒。</p></div>
+<div class="case-summary"><p>85 歲女性，83 歲時因冠狀動脈疾病接受右冠狀動脈及左前降支支架置放，當時亦有心衰竭。兩年後呼吸困難及下肢水腫逐漸加重，急性失代償心衰竭就醫；心肌灌流檢查及中隔收縮異常，使醫師懷疑支架內再狹窄。</p>
+<p>再次冠狀動脈攝影卻未見顯著再狹窄。Echo 的向心性 LVH、限制型充填與 ECG 相對低電壓、假性心肌梗塞型態，促使醫師追查心臟類澱粉沉積症。單株蛋白篩檢、PYP Grade 3、心肌切片及 TTR 基因定序支持 Val142Ile 遺傳型 ATTR-CM；家族篩檢另發現無症狀帶因女兒。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡、心衰竭；向心性 LVH；ECG 相對低電壓（電壓與壁厚不相稱）；假性心肌梗塞型態（pseudo-infarction pattern）；限制型充填、心房擴大；心房顫動</p><p class="case-clues-other"><strong>其他線索</strong> 冠狀動脈攝影未見顯著支架內再狹窄</p></aside>
 
@@ -328,7 +336,8 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 
 
-<div class="case-summary"><p>30 歲男性有高血壓與末期腎病，Echo 顯示壁厚 16 mm 與 apical sparing，PYP-SPECT Grade 3；但心肌切片未發現 amyloid。原文討論轉移性心肌鈣化可能造成偽陽性。</p></div>
+<div class="case-summary"><p>30 歲男性，高血壓及末期腎病、接受腹膜透析，因活動時呼吸困難逐漸加重就醫。Echo 顯示左心室壁厚 16 mm 及相對心尖保留，PYP-SPECT Grade 3，且未發現單株蛋白，一度符合非侵入性診斷 ATTR-CM 的典型線索。</p>
+<p>但患者年齡不典型、ECG 缺乏特徵且 CMR native T1 正常，因此進一步接受心肌切片。剛果紅染色、TTR 免疫組織化學染色及電子顯微鏡均未發現類澱粉沉積證據，作者排除 ATTR-CM，並討論末期腎病相關的轉移性心肌鈣化可能造成 PYP 偽陽性。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>左心室壁厚 16 mm；GLS 相對心尖保留</p><p class="case-clues-other"><strong>其他線索</strong> 30 歲、末期腎病；PYP Grade 3 但 CMR native T1 正常；心肌切片未見 amyloid；作者討論鈣化造成偽陽性</p></aside>
 
@@ -368,7 +377,8 @@ LVOT gradient 不等於 HOCM，cardiac amyloidosis 也會有 SAM 與流出道阻
 
 
 
-<div class="case-summary"><p>58 歲男性出現快速進展的 HFrEF，反覆心衰竭及低血壓使 GDMT 耐受不佳，最終接受心臟移植；原生心臟組織與基因檢查支持 ATTRwt。</p></div>
+<div class="case-summary"><p>58 歲男性，約 10 個月前已診斷 HFrEF（LVEF 15–20%），心導管檢查未發現阻塞性冠狀動脈疾病。接受心衰竭治療後 EF 改善有限，且反覆出現急性失代償心衰竭；低血壓使標準藥物治療耐受不佳。</p>
+<p>之後因呼吸困難、下肢水腫及端坐呼吸等症狀持續惡化，最終接受心臟移植。移植取出的原生心臟組織經剛果紅染色及質譜辨識 TTR 沉積，結合基因檢測確立 ATTRwt。此例顯示非典型年齡與嚴重收縮功能不良並不能單獨排除 ATTRwt。</p></div>
 
 <aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>反覆心衰竭、快速惡化；低血壓、GDMT 耐受不佳（非特異性）</p><p class="case-clues-other"><strong>其他線索</strong> 58 歲、HFrEF 表型，不宜只因年齡或 EF 排除</p></aside>
 
@@ -404,9 +414,10 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 
 
-<div class="case-summary"><p>83 歲台灣男性因漸進性活動喘接受評估，存在向心性 LVH、PYP Grade 2 與游離 κ 輕鏈升高。心肌切片及免疫染色顯示 TTR 與 κ 輕鏈沉積，作者診斷為 ATTRwt 與 AL 混合型心臟澱粉樣變，合併全身性 AL。</p></div>
+<div class="case-summary"><p>83 歲台灣男性，有高血壓病史，因數月來活動時呼吸困難加重接受評估。冠狀動脈攝影顯示血管通暢，Echo 顯示向心性肥厚（平均壁厚 16 mm）、LVEF 65% 與 apical sparing，診斷 HFpEF。CMR 發現瀰漫性心內膜下 LGE、ECV 42.2%。</p>
+<p>PYP Grade 2 但血清及尿液檢查顯示 κ 輕鏈異常，因而進一步接受右心室中隔切片。剛果紅染色確認沉積，IHC 顯示 TTR 主要位於心肌、κ 輕鏈主要分布於血管周圍。TTR 基因檢測未見突變，心外組織為 AL 沉積；作者診斷 ATTRwt 與 AL 心臟類澱粉沉積症並存，合併全身性 AL。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡 HFpEF；向心性 LVH（16 mm）；GLS 下降、apical sparing；瀰漫性心內膜下 LGE、ECV 42.2%</p><p class="case-clues-other"><strong>其他線索</strong> PYP Grade 2 合併游離 κ 輕鏈升高；需蛋白分型評估 AL 與 ATTR 並存</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p>高齡 HFpEF；向心性 LVH（16 mm）；ECG 相對低電壓、假性心肌梗塞型態；GLS 下降、apical sparing；瀰漫性心內膜下 LGE、ECV 42.2%</p><p class="case-clues-other"><strong>其他線索</strong> PYP Grade 2 合併游離 κ 輕鏈升高；需蛋白分型評估 AL 與 ATTR 並存</p></aside>
 
 
 
@@ -447,9 +458,10 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 
 
-<div class="case-summary"><p>34 歲印度男性經組織學、免疫組織化學及 TTR 基因分析支持 ATTRwt 診斷。</p></div>
+<div class="case-summary"><p>34 歲印度男性，有三年高血壓病史，因活動時呼吸困難（NYHA II）就診。ECG 顯示左心室肥厚，Echo 發現不對稱中隔肥厚（24 mm）、舒張功能異常及 GLS 下降伴心尖保留；血壓控制後仍有活動喘。</p>
+<p>腹部脂肪切片（非心肌切片）剛果紅呈陽性，IHC 的 TTR 染色陽性；TTR 基因未發現變異。作者據此及心臟影像判定 ATTRwt 心肌病變。因血清游離輕鏈比例亦異常、未做骨髓檢查，應留意本例分型及心臟受累證據的限制。</p></div>
 
-<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">典型 Red Flags 尚未有足夠資料。</p><p class="case-clues-other"><strong>其他線索</strong> 34 歲，年齡非典型，不能據此排除；首發症狀、ECG、Echo 等 red flags 細項待核對</p></aside>
+<aside class="case-clues" aria-label="案件線索"><strong class="case-clues-title">Red Flags</strong><p class="case-clues-unknown">不對稱中隔肥厚（24 mm）；GLS 下降、apical sparing；舒張功能異常。</p><p class="case-clues-other"><strong>其他線索</strong> 34 歲，年齡非典型，不能據此排除；腹部脂肪切片 TTR IHC 陽性；未取心肌組織</p></aside>
 
 
 
@@ -464,11 +476,11 @@ ATTRwt 也可能在 60 歲以前以快速進展的 HFrEF 出現。本例因反�
 
 <div class="case-facts"><div><span>患者</span><strong>34 歲男性</strong></div><div><span>診斷</span><strong>ATTRwt</strong></div></div>
 
-**個案：** 34M、印度個案｜組織學與基因檢查支持 ATTRwt  
+**個案：** 34M、印度個案｜腹部脂肪組織學與基因檢查支持 ATTRwt  
 **期刊：** 2021｜Medicine  
 **核心議題：** 早期診斷、非典型表現、biopsy
 
-ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本例僅 34 歲，透過組織學、免疫組織化學及 TTR 基因分析支持 ATTRwt 診斷。
+ATTRwt 雖然典型發生於高齡男性，但不能單純以年齡排除。本例僅 34 歲，以腹部脂肪切片剛果紅、免疫組織化學染色及 TTR 基因分析支持 ATTRwt；心肌受累由臨床與 Echo 評估，非心肌切片確認。
 
 </details>
 
@@ -690,6 +702,7 @@ html:has(#case-results) { --sl-content-width: 55rem; }
 .case-journal { font-size: .8rem; color: var(--sl-color-gray-2); margin: .3rem 0 .75rem !important; line-height: 1.55; }
 .case-pending { color: var(--sl-color-gray-2); font-weight: 600; }
 .case-summary p { font-size: .98rem; line-height: 1.75; margin: 0 !important; }
+.case-summary p + p { margin-top: .55rem !important; }
 .case-clues { background: var(--case-soft); border-radius: .4rem; padding: .75rem .9rem; margin: .9rem 0 !important; }
 .case-clues-title { display: block; color: var(--case-accent); font-size: .86rem; font-weight: 700; }
 .case-clues p { font-size: .9rem; line-height: 1.65; margin: .25rem 0 0 !important; overflow-wrap: anywhere; }

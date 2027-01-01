@@ -243,6 +243,23 @@ description: ATTR-CM 群體研究、臨床試驗、診斷研究、影像與篩�
 
 > **註記（非原文內容）：** A97S 那一組四篇串起來看，主線是「ATTR-ACT 沒收 A97S，所以台灣自己補」——2020 建立表型與預後基線，2023 看 6 個月的 NT-proBNP，2024 看 12 個月的 GLS。另外 2020 那篇只有 14% 出現 relative apical sparing，代表在 A97S 病人身上不能用典型 strain pattern 來排除診斷。
 
+## 篩檢與診斷研究
+
+<article class="paper-card" id="tsutsui-2019-pyp">
+
+### 2019｜日本單中心：日常臨床 PYP 篩檢
+
+**期刊：** Tsutsui Y, et al. *Circulation Reports*. 2019;1(7):277–285.
+
+- 日本福岡單中心 2015–2017 年因疑似 ATTR 心臟類澱粉沉積症接受 PYP 的 98 人；18 人（18.4%）呈 G2–3。
+- Grade 0／1／2／3 分別為 44／36／10／8 人；Grade 1 占 36.7%。
+- 單中心的影像陽性比例，不代表全國平均或最終確診率。
+
+- [獨立文獻摘要：完整分布、逐年送檢量、研究限制](./tsutsui-2019-pyp/)
+- [原始論文](https://doi.org/10.1253/circrep.CR-19-0015)
+
+</article>
+
 ## 瓣膜疾病／結構性心臟病
 
 <article class="paper-card">

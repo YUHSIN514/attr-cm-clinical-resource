@@ -122,6 +122,10 @@ export default defineConfig({
             {
               label: '文獻索引',
               link: '/research/'
+            },
+            {
+              label: 'PYP 篩檢研究｜Tsutsui 2019',
+              link: '/research/tsutsui-2019-pyp/'
             }
           ]
         },
